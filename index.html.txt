@@ -1,0 +1,638 @@
+<!doctype html><html lang="zh-Hant"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1"><title>沖繩慢旅｜2027 春節</title><style>
+:root{--ink:#243f3b;--green:#385c50;--paper:#f6f4ed;--line:#dedfd5;--muted:#4d5c52;--pink:#eec5bb}*{box-sizing:border-box}body{margin:0;background:var(--paper);color:var(--ink);font:18px/1.65 system-ui,sans-serif}button,input,select,textarea{font:inherit;color:inherit}button,a{cursor:pointer}button{border:1px solid var(--line);background:white;border-radius:8px;padding:8px 14px;min-height:44px}button:hover{background:#e9ede3}a{color:var(--green)}header{padding:22px 5%;border-bottom:1px solid var(--line);display:flex;justify-content:space-between;align-items:center}.brand{font-weight:800;letter-spacing:3px}.tiny{font-size:13px;letter-spacing:2px;color:var(--muted)}main{max-width:1400px;margin:auto;padding:32px 5%}.hero{display:grid;grid-template-columns:1.4fr 1fr;gap:24px;align-items:center}h1{font-family:serif;font-size:52px;line-height:1.25;margin:10px 0}h2{font-size:28px;margin:0}p{margin:10px 0}.heroArt{height:205px;border-radius:90px 12px 12px 12px;background:#dfe8dc;position:relative;overflow:hidden}.sun{position:absolute;width:82px;height:82px;border-radius:50%;background:#eebda2;right:65px;top:23px}.sea{position:absolute;bottom:0;background:#8eafa4;width:120%;height:85px;transform:rotate(-8deg);left:-10%}.island{position:absolute;background:#4c7060;width:180px;height:45px;border-radius:70% 20%;bottom:55px;left:45px;transform:rotate(-14deg)}.artLabel{position:absolute;right:25px;bottom:15px;color:white;letter-spacing:4px}.stats{display:grid;grid-template-columns:repeat(4,1fr);margin:28px 0;border:1px solid var(--line);border-radius:12px;background:#ffffff80}.stats div{padding:18px 24px;border-right:1px solid var(--line)}.stats b{display:block;font-size:22px}.muted{color:var(--muted);font-size:16px}.tabs,.dates{display:flex;gap:9px;overflow:auto;padding:5px 0 20px}.tabs button{border:0;background:transparent}.tabs button.active{background:var(--green);color:white}.dates button{min-width:130px;text-align:left;padding:13px 17px}.dates button.active{background:#e2eadf;border-color:var(--green)}.dates strong{display:block;font-size:23px}.layout{display:grid;grid-template-columns:minmax(0,1.65fr) minmax(280px,1fr);gap:26px}.panel{background:#fffefa;border:1px solid var(--line);padding:24px;border-radius:12px;margin-bottom:20px}.row{display:flex;justify-content:space-between;align-items:center;gap:12px}.tag{background:#f4e7d4;color:#6b4d2c;font-size:14px;border-radius:5px;padding:3px 8px;white-space:nowrap}.ok{background:#dfeadc;color:#416044}.entry{display:grid;grid-template-columns:84px minmax(0,1fr);gap:12px;margin-top:20px}.time{font-size:21px;font-weight:750;padding-top:9px;font-variant-numeric:tabular-nums}.card{border-left:3px solid #b8c8b2;background:white;box-shadow:0 3px 15px #334c3b08;padding:16px;border-radius:0 10px 10px 0}.card h3{margin:0;font-size:22px}.note{font-size:16px;background:#f1f2e9;padding:8px 11px;border-radius:6px;margin-top:10px}.tools{display:flex;align-items:center;flex-wrap:wrap;gap:7px;margin-top:10px}.tools button{font-size:16px;padding:7px 10px;min-height:44px}.route{display:flex;flex-wrap:wrap;gap:8px;margin:17px 0}.route span{background:#e9eee5;padding:5px 10px;border-radius:5px;font-size:16px}iframe{border:0;border-radius:9px;width:100%;height:240px;background:#e8eee5}input,select,textarea{padding:9px;border:1px solid #cdd5cb;border-radius:6px;background:white;max-width:100%}label{display:block;font-size:16px;margin:12px 0}label input,label textarea,label select{display:block;width:100%;margin-top:4px}dialog{border:0;border-radius:15px;padding:26px;width:min(560px,95vw);max-height:90vh}dialog::backdrop{background:#18362f66}.formgrid{display:grid;grid-template-columns:1fr 1fr;gap:0 15px}.primary{background:var(--green);color:white}.full{width:100%}.check{padding:13px 0;border-bottom:1px solid var(--line)}footer{padding:25px 0;font-size:15px;color:var(--muted)}.hidden{display:none}@media(max-width:800px){main{padding:24px 5%}h1{font-size:37px}.hero{grid-template-columns:1fr}.heroArt{height:130px}.stats{grid-template-columns:1fr 1fr}.stats div{padding:12px}.layout{grid-template-columns:1fr}header{font-size:15px}.row{flex-wrap:wrap}}
+
+.trip-stats{grid-template-columns:repeat(2,minmax(0,1fr));margin-bottom:18px}
+.trip-stats div:last-child{border-right:0}
+.flight-grid{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:14px;margin-top:16px}
+.flight-card{border:1px solid var(--line);border-radius:10px;background:#f8faf4;padding:15px;min-width:0}
+.flight-card h3{font-size:21px;margin:0}
+.flight-airports{display:grid;grid-template-columns:minmax(0,1fr) auto minmax(0,1fr);align-items:center;gap:12px;margin:12px 0}
+.flight-airports strong{display:block;font-size:28px;font-variant-numeric:tabular-nums;line-height:1.25}
+.flight-airports div:last-child{text-align:right}
+.flight-meta{border-top:1px solid var(--line);padding-top:9px;margin-bottom:0}
+.flight-notes{margin-top:12px}
+@media(max-width:650px){.flight-grid{grid-template-columns:1fr}}
+.weather-note{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:center;gap:8px 16px;padding:12px 14px}.weather-note a{font-weight:700;padding:8px 0}
+.weather-grid{display:grid;grid-template-columns:repeat(auto-fit,minmax(min(100%,175px),1fr));gap:10px}
+.weather-card p{margin:4px 0}.weather-card h3{margin-top:5px}.weather-selected{border:2px solid #365e57;background:#eaf4ec}
+.dining-card p{margin:3px 0 5px}.dining-card a{font-weight:700}
+
+.card h3, .dining-card strong, .flight-card h3 { overflow-wrap: anywhere; }
+.artLabel { background: #2d5047; padding: 3px 8px; border-radius: 5px; }
+@media (max-width: 480px) {
+  .tabs { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+  .entry { grid-template-columns: minmax(0, 1fr); gap: 6px; }
+  .time { display: flex; align-items: baseline; gap: 12px; }
+  .time .muted::before { content: "– "; }
+  .panel { padding: 16px; }
+  .formgrid { grid-template-columns: minmax(0, 1fr); }
+}
+</style><header><div class="brand">島日和 <span class="tiny">OKINAWA JOURNAL</span></div><span>2027 春節 · 家族慢旅</span></header><main><section class="hero"><div><div class="tiny">FEBRUARY 05 — 10, 2027</div><h1>把日子放慢，<br>一起去沖繩。</h1><p class="muted">8 位大人的春節旅行手帳，為每一次停留留點餘裕。</p></div><div class="heroArt" aria-label="沖繩海島插畫"><div class="sun"></div><div class="sea"></div><div class="island"></div><div class="artLabel">海と、桜と、家族。</div></div></section><div class="stats trip-stats">
+  <div><span class="muted">旅程</span><b>6 天 5 夜</b></div>
+  <div><span class="muted">租車時間</span><b>2/5 12:00 → 2/9 18:00</b></div>
+</div>
+<section class="panel" aria-labelledby="flightHeading">
+  <div class="row"><h2 id="flightHeading">班機資訊</h2><span class="muted">起降時間皆為當地時間，日本比台灣快 1 小時</span></div>
+  <div class="flight-grid">
+    <article class="flight-card">
+      <span class="muted">去程｜2027/2/5（五）</span>
+      <h3>泰國獅航 SL380</h3>
+      <div class="flight-airports">
+        <div><span>台灣桃園 TPE</span><strong>09:00</strong><span class="muted">第 1 航廈</span></div>
+        <span aria-hidden="true">→</span>
+        <div><span>沖繩那霸 OKA</span><strong>11:15</strong><span class="muted">國際線</span></div>
+      </div>
+      <p class="muted flight-meta">飛行 1 小時 15 分 · 經濟艙 · 票面托運 20 公斤</p>
+      <p class="muted">航廈依目前航班資料，出發前請以航空公司公告為準。</p>
+    </article>
+    <article class="flight-card">
+      <span class="muted">回程｜2027/2/10（三）</span>
+      <h3>日本越洋航空 NU301</h3>
+      <div class="flight-airports">
+        <div><span>沖繩那霸 OKA</span><strong>08:40</strong><span class="muted">國際線</span></div>
+        <span aria-hidden="true">→</span>
+        <div><span>台灣桃園 TPE</span><strong>09:15</strong><span class="muted">第 2 航廈</span></div>
+      </div>
+      <p class="muted flight-meta">飛行 1 小時 35 分 · 票面托運 2 件（重量未列）</p>
+    </article>
+  </div>
+  <details class="flight-notes">
+    <summary>班機個人備註</summary>
+    <label>2/5 去程備註<input id="outboundFlight"></label>
+    <label>2/10 回程備註<input id="returnFlight"></label>
+  </details>
+</section>
+<nav class="tabs" id="tabs"></nav><div id="itineraryUpdate" hidden class="note">此瀏覽器仍使用先前儲存的行程。要套用新版預設，請先匯出備份，再按「套用新版」。 <button onclick="exportData()">匯出備份</button> <button onclick="applyNewPlan()">套用新版</button></div><div id="content"></div><footer>修改會保存在此瀏覽器；不同裝置不會自動同步。可用「匯出／匯入」備份與交換行程。所有移動時間為可編輯的規劃估值，並非即時導航。</footer></main><dialog id="editor"><form id="form"><h2>編輯這一站</h2><div class="formgrid"><label>日期<select name="day"></select></label><label>景點／活動<input name="title" required></label><label>停留長度（分鐘）<input name="duration" type="number" min="0" required></label><label>前往此站車程（分鐘）<input name="travel" type="number" min="0" required></label><label>狀態<select name="status"><option>待確認</option><option>已確定</option></select></label></div><label>此站開始時間（選填，留白則自動接續）<input name="start" type="time"></label><label>地圖搜尋地點／地址（待選定可留白）<input name="place"></label><div class="row"><button type="button" onclick="editor.close()">取消</button><button class="primary">儲存並重排行程</button></div></form></dialog><input id="importFile" class="hidden" type="file" accept="application/json"><script>
+const initial = {
+  "days": [
+    [
+      "2027-02-05",
+      "抵達・恩納",
+      300
+    ],
+    [
+      "2027-02-06",
+      "北部・八重岳",
+      720
+    ],
+    [
+      "2027-02-07",
+      "移動・那霸",
+      720
+    ],
+    [
+      "2027-02-08",
+      "奧武島・COSTCO",
+      600
+    ],
+    [
+      "2027-02-09",
+      "市區・接送與還車",
+      720
+    ],
+    [
+      "2027-02-10",
+      "返程",
+      360
+    ]
+  ],
+  "items": [
+    {
+      "day": 0,
+      "title": "專車送機",
+      "duration": 10,
+      "travel": 0,
+      "status": "待確認",
+      "start": "05:00",
+      "place": "新北市板橋區",
+      "id": "260ab98a-1510-4c63-98cf-dd11f6fad249"
+    },
+    {
+      "day": 0,
+      "title": "桃園機場",
+      "duration": 180,
+      "travel": 50,
+      "status": "已確定",
+      "start": "",
+      "place": "桃園國際機場第一航站",
+      "id": "ac9cba3c-782c-4bfb-b7a0-fbb066c0834a"
+    },
+    {
+      "day": 0,
+      "title": "9:00 泰國獅航 SL380 桃機起飛",
+      "duration": 95,
+      "travel": 0,
+      "status": "已確定",
+      "start": "09:00",
+      "place": "桃園機場第一航站",
+      "id": "d2e24b2d-ac98-478f-aeda-3a1136a95174"
+    },
+    {
+      "id": "31a35b24-5b0d-4b16-97c5-6a9977c4ae97",
+      "day": 0,
+      "title": "11:15 泰國獅航 SL380 抵達那霸",
+      "duration": 60,
+      "travel": 0,
+      "status": "已確定",
+      "start": "11:15",
+      "place": "那霸機場"
+    },
+    {
+      "day": 0,
+      "title": "等待租車公司接駁車（國際線抵達後，於一樓大廳出入口左手邊1號站牌『1 レンタカー送迎車のりば』等待接駁車。）",
+      "duration": 20,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "迪斐世 沖繩那霸機場店 (國際線)",
+      "id": "10771250-29e6-4b62-bac3-e28d589b3969"
+    },
+    {
+      "id": "5f9c4c11-bce1-4a90-a5a3-0db16c4f7be6",
+      "day": 0,
+      "title": "租車公司取車",
+      "duration": 30,
+      "travel": 15,
+      "status": "待確認",
+      "start": "",
+      "place": "〒901-0235 沖縄県豊見城市名嘉地256-5"
+    },
+    {
+      "day": 1,
+      "title": "飯店早餐後12:00集合出發",
+      "duration": 120,
+      "travel": 0,
+      "status": "待確認",
+      "start": "10:00",
+      "place": "",
+      "id": "a935c609-675f-47f6-81d8-f1211700506a"
+    },
+    {
+      "id": "b420db9f-8a4d-4f9f-b2e6-5541d9e88b0d",
+      "day": 1,
+      "title": "岸本食堂 八重岳店｜午餐",
+      "duration": 60,
+      "travel": 75,
+      "status": "待確認"
+    },
+    {
+      "id": "17f59f7f-2eab-4bf3-bfc8-1b85abcd5594",
+      "day": 1,
+      "title": "八重岳賞櫻",
+      "duration": 75,
+      "travel": 15,
+      "status": "待確認"
+    },
+    {
+      "id": "f44d9d40-92b4-492d-8f30-423cc5671742",
+      "day": 1,
+      "title": "返回 HIYORI 休息",
+      "duration": 90,
+      "travel": 75,
+      "status": "待確認"
+    },
+    {
+      "id": "4f29243a-f491-454b-b816-02aea8427821",
+      "day": 2,
+      "title": "12:00 HIYORI 退房",
+      "duration": 30,
+      "travel": 0,
+      "status": "已確定",
+      "start": "",
+      "place": "Hiyori Ocean Resort Okinawa"
+    },
+    {
+      "id": "25018944-b613-4822-8915-8cc805c69889",
+      "day": 2,
+      "title": "嘉手納道之驛｜短停",
+      "duration": 35,
+      "travel": 40,
+      "status": "待確認"
+    },
+    {
+      "id": "66129205-0834-4b24-8e33-3f8ca4dd79d3",
+      "day": 2,
+      "title": "hoppepan 買麵包",
+      "duration": 25,
+      "travel": 35,
+      "status": "待確認"
+    },
+    {
+      "id": "2eaf076a-5bdd-4c8d-b480-ad8ecdd71c03",
+      "day": 2,
+      "title": "EXES 那霸入住與休息",
+      "duration": 120,
+      "travel": 30,
+      "status": "已確定"
+    },
+    {
+      "id": "0cd44e4c-258e-433d-866d-2c217a2e9b95",
+      "day": 2,
+      "title": "晚餐｜廣島大阪燒",
+      "duration": 90,
+      "travel": 3,
+      "status": "待確認",
+      "start": "",
+      "place": "広島お好み焼 なお家"
+    },
+    {
+      "id": "2c7fa6c2-a7fd-434d-9aee-0794b2a12b0a",
+      "day": 3,
+      "title": "早餐｜房間內早餐後11:00飯店集合出發",
+      "duration": 60,
+      "travel": 0,
+      "status": "已確定",
+      "start": "10:00",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA"
+    },
+    {
+      "id": "69b6b0b0-39be-408f-9e93-7a6413d3b3df",
+      "day": 5,
+      "title": "EXES 那霸退房",
+      "duration": 15,
+      "travel": 0,
+      "status": "待確認"
+    },
+    {
+      "id": "fdcac44b-d43d-4596-92ed-867a9ad50af6",
+      "day": 5,
+      "title": "抵達那霸機場國際線／報到",
+      "duration": 115,
+      "travel": 30,
+      "status": "待確認"
+    },
+    {
+      "id": "688f02e5-53af-4606-b6bb-00925fad3188",
+      "day": 5,
+      "title": "08:40 日本越洋航空 NU301 起飛",
+      "duration": 0,
+      "travel": 0,
+      "status": "已確定",
+      "start": "08:40"
+    },
+    {
+      "id": "283b060e-efc7-474b-ad5d-021ca5dabbfc",
+      "day": 0,
+      "title": "午餐｜うるま食堂候選",
+      "duration": 60,
+      "travel": 45,
+      "status": "待確認"
+    },
+    {
+      "id": "21b566b2-b482-4a2d-a779-9e38d795733a",
+      "day": 0,
+      "title": "HIYORI Ocean Resort 入住與休息",
+      "duration": 90,
+      "travel": 30,
+      "status": "已確定"
+    },
+    {
+      "id": "c705f837-268a-46b1-af1a-227c86e5764b",
+      "day": 0,
+      "title": "業務超市 宇流麻石川店",
+      "duration": 60,
+      "travel": 10,
+      "status": "待確認",
+      "start": "",
+      "place": "業務超市 宇流麻石川店"
+    },
+    {
+      "id": "tomari-20270208-gather",
+      "day": 3,
+      "title": "奧武島",
+      "duration": 90,
+      "travel": 50,
+      "status": "待確認",
+      "place": "奧武島",
+      "start": ""
+    },
+    {
+      "id": "tomari-20270208-market",
+      "day": 3,
+      "title": "COSTCO好市多 沖繩店",
+      "duration": 120,
+      "travel": 15,
+      "status": "待確認",
+      "place": "COSTCO好市多 沖繩店",
+      "start": ""
+    },
+    {
+      "id": "tomari-20270208-rest",
+      "day": 3,
+      "title": "返回飯店",
+      "duration": 60,
+      "travel": 60,
+      "status": "待確認",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
+      "start": ""
+    },
+    {
+      "id": "tomari-20270208-dinner",
+      "day": 3,
+      "title": "晚餐｜那霸燒肉待定",
+      "duration": 90,
+      "travel": 15,
+      "status": "待確認",
+      "place": "",
+      "start": ""
+    },
+    {
+      "id": "return-20270209-shopping",
+      "day": 4,
+      "title": "新都心／DFS 購物與午餐",
+      "duration": 160,
+      "travel": 20,
+      "status": "待確認",
+      "place": "沖縄 DFS 那覇",
+      "details": "12:00 從飯店出發，購物與午餐時間可彈性分配，15:00 左右啟程回飯店。"
+    },
+    {
+      "id": "return-20270209-dropoff",
+      "day": 4,
+      "title": "送長輩回 EXES 那霸｜16:00 前",
+      "duration": 15,
+      "travel": 30,
+      "status": "已確定",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
+      "deadline": 960,
+      "details": "暫排 15:30 抵達飯店。長輩之後可選擇飯店休息，或自行逛國際通、琉貿百貨；其餘人前往還車。"
+    },
+    {
+      "id": "return-20270209-fuel",
+      "day": 4,
+      "title": "自行前往加油、整理車輛",
+      "duration": 30,
+      "travel": 30,
+      "status": "待確認",
+      "details": "先在飯店卸下行李與採買品，再依租車公司的規定加油。長輩留在那霸市區。"
+    },
+    {
+      "id": "return-20270209-return",
+      "day": 4,
+      "title": "自行辦理還車｜18:00 前完成",
+      "duration": 30,
+      "travel": 15,
+      "status": "已確定",
+      "details": "暫排 17:00–17:30 辦理，預留 30 分鐘緩衝至租期截止；實際車程及還車手續待確認。"
+    },
+    {
+      "id": "return-20270209-back",
+      "day": 4,
+      "title": "還車後返回那霸市區集合",
+      "duration": 0,
+      "travel": 40,
+      "status": "待確認",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
+      "details": "還車後的接駁、計程車或其他交通待確認，暫排 18:10 回到飯店附近。"
+    },
+    {
+      "id": "return-20270209-dinner",
+      "day": 4,
+      "title": "晚餐｜那霸市區餐廳待選",
+      "duration": 90,
+      "travel": 20,
+      "status": "待確認",
+      "details": "暫排 18:30 與長輩一起晚餐，餐廳與集合地點待確認。"
+    },
+    {
+      "id": "45626eb9-2cd3-43e4-809e-e15cf2e11137",
+      "day": 0,
+      "title": "晚餐｜ぱいかじ 恩納店",
+      "duration": 90,
+      "travel": 15,
+      "status": "待確認",
+      "start": "",
+      "place": ""
+    },
+    {
+      "id": "568519f2-7d0e-42ce-8738-5a57fac93785",
+      "day": 1,
+      "title": "晚餐｜海鮮島豚 和食のぶ 恩納店 アグー レストラン",
+      "duration": 90,
+      "travel": 15,
+      "status": "待確認",
+      "start": "",
+      "place": "海鮮島豚 和食のぶ 恩納店 アグー レストラン"
+    },
+    {
+      "day": 0,
+      "title": "宿｜沖繩日和海洋度假村",
+      "duration": 60,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "沖繩日和海洋度假村",
+      "id": "01c06f62-c9d2-4d91-a7b0-527f9c2b0f8b"
+    },
+    {
+      "day": 1,
+      "title": "宿｜沖繩日和海洋度假村",
+      "duration": 60,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "沖繩日和海洋度假村",
+      "id": "7545cd02-fdf4-4f31-9f38-270ea21bf49d"
+    },
+    {
+      "day": 2,
+      "title": "宿｜沖繩喜璃愈志度假村-EXES那霸",
+      "duration": 60,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "沖繩喜璃愈志度假村-EXES那霸",
+      "id": "51bbc822-b6c7-4462-a38d-2db1fff564ec"
+    },
+    {
+      "day": 3,
+      "title": "宿｜沖繩喜璃愈志度假村-EXES那霸",
+      "duration": 60,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "沖繩喜璃愈志度假村-EXES那霸",
+      "id": "65654e5d-70ab-4cb4-87a6-2f1e765d5a30"
+    },
+    {
+      "day": 4,
+      "title": "宿｜沖繩喜璃愈志度假村-EXES那霸",
+      "duration": 60,
+      "travel": 0,
+      "status": "待確認",
+      "start": "",
+      "place": "沖繩喜璃愈志度假村-EXES那霸",
+      "id": "ba635e68-846a-493b-91b8-0aa0b0956096"
+    }
+  ],
+  "revision": 8,
+  "stayNorth": "HIYORI Ocean Resort Okinawa｜2/5–2/7（2 晚）",
+  "stayNaha": "OKINAWA KARIYUSHI RESORT EXES NAHA｜2/7–2/10（3 晚）",
+  "car": "Toyota Alphard／Vellfire，8 人座；車款、行李容量與訂單待確認",
+  "outboundFlight": "",
+  "returnFlight": ""
+};
+
+const diningPlaces = [
+  {match: /泊港漁市場|泊いゆまち/, name: '泊いゆまち（泊港漁市場）', query: '泊いゆまち 那覇市港町1-1-18', intro: '鮮魚、生魚片及沖繩海產直賣市場。現行公布年中無休、06:00–18:00，各攤營業不同，午後可能售完提早收攤。建議 14:00–15:00 間到訪。', source: 'https://www.tomariiyumachi.com/'},
+
+  {match: /うるま食堂/, name: 'うるま食堂', query: '沖縄 うるま食堂', intro: '第一天的午餐候選。店址與菜單待確認，地圖連結會開啟搜尋結果。'},
+  {match: /きしもと食堂|岸本食堂/, name: 'きしもと食堂 八重岳店', query: '沖縄 本部町 きしもと食堂 八重岳店', intro: '老字號沖繩麵店，招牌是柴魚高湯搭配有嚼勁的粗麵，也有沖繩炊飯。'},
+  {match: /ぱいかじ/, name: '沖縄の台所 ぱいかじ 恩納本店', query: '沖縄の台所 ぱいかじ 恩納本店', intro: '恩納村的沖繩料理居酒屋，供應琉球家常菜與下酒小菜。8 人訂位待確認。'},
+  {match: /hoppepan|ほっぺパン/i, name: 'hoppepan（ほっぺパン）', query: '沖縄 宜野湾 ほっぺパン hoppepan', intro: '宜野灣的麵包店，有甜麵包、鹹麵包和三明治，適合外帶。'},
+  {match: /PORTO del mare|披薩／廣島大阪燒/i, name: 'pizzaPORTO del mare Uojima', query: '那覇 pizzaPORTO del mare Uojima', intro: '那霸的披薩餐廳，適合點幾款披薩一起分食。晚餐候選。'},
+  {match: /なお家|廣島大阪燒/, name: '広島お好み焼 なお家', query: '那覇 広島お好み焼 なお家', intro: '廣島風大阪燒候選，以分層鐵板料理為特色。8 人座位與訂位待確認。'}
+];
+
+function restaurantCards(item) {
+  return diningPlaces.filter(restaurant => restaurant.match.test(item.title)).map(restaurant => `
+    <div class="note dining-card">
+      <strong>${esc(restaurant.name)}</strong>
+      <p>${esc(restaurant.intro)}</p>
+      ${restaurant.source ? `<a href="${esc(restaurant.source)}" target="_blank" rel="noopener noreferrer">官方資訊 ↗</a> · ` : ''}
+      <a href="https://www.google.com/maps/search/?api=1&amp;query=${encodeURIComponent(restaurant.query)}" target="_blank" rel="noopener noreferrer">在 Google 地圖查看 ↗</a>
+    </div>`).join('');
+}
+
+let data;try{data=JSON.parse(localStorage.getItem('okinawa27'))||structuredClone(initial)}catch{data=structuredClone(initial)}let day=0,tab=0,editing=null;const tabs=['每日行程','天氣','住宿與租車','備份與說明'];function save(){try{localStorage.setItem('okinawa27',JSON.stringify(data))}catch{alert('儲存失敗，請匯出備份')}render()}function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function tm(n){return (n>=1440?'次日 ':'')+String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}function list(){return data.items.filter(x=>x.day===day)}function place(x){return x.place||({'八重岳賞櫻':'沖縄 八重岳','岸本食堂 八重岳店｜午餐':'沖縄 きしもと食堂 八重岳店','嘉手納道之驛｜短停':'沖縄 道の駅かでな','hoppepan 買麵包':'沖縄 hoppepan','HIYORI Ocean Resort 入住與休息':'HIYORI Ocean Resort Okinawa','EXES 那霸入住與休息':'Okinawa EXES Naha','晚餐｜ぱいかじ 恩納店':'沖縄 ぱいかじ 恩納店','PARCO CITY':'沖縄 PARCO CITY','新都心／DFS':'沖縄 DFS 那覇','簡單午餐｜嘉手納驛之館候選':'沖縄 嘉手納 道の駅','晚餐｜ぱいかじ 恩納店候選':'沖縄 ぱいかじ 恩納店'}[x.title])||''}function maps(){let a=list().map(place).filter(Boolean);if(a.length<2)return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a[0]||'沖縄');return 'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent('沖縄 '+a[0])+'&destination='+encodeURIComponent('沖縄 '+a.at(-1))+'&waypoints='+encodeURIComponent(a.slice(1,-1).map(x=>'沖縄 '+x).join('|'))+'&travelmode=driving'}
+function applyNewPlan(){
+  if (!confirm('以新版預設取代目前瀏覽器的行程？班機備註會保留，原有的景點與備註請先匯出備份。')) return;
+  const previous = data;
+  data = structuredClone(initial);
+  data.outboundFlight = flightNote(previous.outboundFlight);
+  data.returnFlight = previous.returnFlight || '';
+  if (previous.costs) data.costs = previous.costs;
+  save();
+}
+function flightNote(value){
+  return value === '11:15 抵達那霸（航班號待填）' ? '' : (value ?? '');
+}
+let dateScrollLeft = 0;
+
+function render(){
+  const previousDateStrip = document.getElementById('datesNav');
+  if (previousDateStrip) dateScrollLeft = previousDateStrip.scrollLeft;
+
+  document.getElementById('itineraryUpdate').hidden = data.revision === initial.revision;
+  outboundFlight.value = flightNote(data.outboundFlight);
+  returnFlight.value = data.returnFlight ?? '';
+  document.getElementById('tabs').innerHTML=tabs.map((x,i)=>`<button class="${i===tab?'active':''}" onclick="tab=${i};render()">${x}</button>`).join('');let c=document.getElementById('content');if(tab===0){let t=Number(data.days[day][2]);let cards=list().map((x,i)=>{t+=Number(x.travel);if(x.start)t=x.start.split(':').reduce((a,b,i)=>a+Number(b)*(i?1:60),0);let start=t;t+=Number(x.duration);return `<div class="entry"><div class="time">${tm(start)}<div class="muted">${tm(t)}</div></div><div class="card"><div class="row"><h3>${esc(x.title)}</h3><span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span></div><div class="muted">停留 ${x.duration} 分鐘 · 前段移動 ${x.travel} 分鐘（估）</div>${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${x.deadline && t > x.deadline ? '<p style="color:#b54b39">⚠ 已超過 16:00 回飯店的安排，請縮短前面的行程。</p>' : ''}${day===4&&(x.title.includes('完成還車')||x.id==='return-20270209-return')&&t>1080?'<p style="color:#b54b39">⚠ 排程超出 18:00 還車期限，請縮短前面行程。</p>':''}<div class="tools"><button onclick="edit('${x.id}')">編輯</button><button aria-label="上移" onclick="move('${x.id}',-1)">↑</button><button aria-label="下移" onclick="move('${x.id}',1)">↓</button><button onclick="removeItem('${x.id}')">刪除</button><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place(x)||'沖縄')}" target="_blank" rel="noopener">地圖 ↗</a></div></div></div>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div><button onclick="edit(null)">＋ 新增一站</button></div><div class="row"><label>日期 <input type="date" value="${esc(data.days[day][0])}" onchange="data.days[day][0]=this.value;save()"></label><label>今日起點 <input type="time" value="${tm(Number(data.days[day][2]))}" onchange="data.days[day][2]=this.value.split(':').reduce((a,b,i)=>a+Number(b)*(i?1:60),0);save()"></label></div><div class="note weather-note">
+  <div><strong>每日天氣</strong><br><span class="muted">沖繩本島｜日本氣象廳預報</span></div>
+  <button type="button" onclick="openWeather()">查看天氣 →</button>
+</div><p class="muted">修改起點、車程或停留時間，後續站點自動更新；選填的指定開始時間會固定，請留意衝突。</p>${cards||'<p>今天尚無行程，新增一站開始安排。</p>'}</section><aside><div class="panel"><div class="tiny">ROUTE OVERVIEW</div><h2>今天怎麼走</h2><div class="route">${list().map((x,i)=>`<span>${i+1} · ${esc(x.title.split('｜')[0])}</span>`).join(' → ')}</div><iframe title="當日區域地圖" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(day<2?'沖縄 '+(day===1?'八重岳':'恩納村'):'沖縄 那覇')}&output=embed"></iframe><p class="muted">區域地圖供定位；導航僅包含已填地點的站點，未定住宿、餐廳與站點不納入。地址與車程待確認。</p><a href="${maps()}" target="_blank" rel="noopener">Google 地圖：已填地點的移動順序 ↗</a></div><div class="panel"><h3>可替換／休息候選</h3><select class="full" id="alternative"><option>直接回飯店休息</option><option>超市／商場內休息</option><option>嘉手納驛之館</option><option>讀谷短暫停留</option><option>美國村短暫停留</option><option>琉貿百貨用餐</option></select><p class="muted">新增為「待確認」，可再上移到希望的位置。</p><button class="full" onclick="addAlternative()">加入今日候選</button></div></aside></div>`}else if(tab===weatherTab){
+  c.innerHTML=weatherPage();
+  if(!forecast && !weatherLoading && !weatherError) loadWeather();
+}else if(tab===2){c.innerHTML=`<div class="layout"><div class="panel"><h2>住得舒服，移動輕鬆</h2><label>2/5–2/7 北部住宿<input value="${esc(data.stayNorth)}" onchange="data.stayNorth=this.value;save()"></label><label>2/7–2/10 那霸住宿<input value="${esc(data.stayNaha)}" onchange="data.stayNaha=this.value;save()"></label><label>租車與訂單備註<textarea onchange="data.car=this.value;save()">${esc(data.car)}</textarea></label><p>租車條件：2027/2/5 12:00–2/9 18:00</p><p class="tag">住宿已安排。實際入住時間、取還車細節與車款待確認。</p></div><div class="panel"><h2>預訂前確認</h2><p class="check">8 位成人＋行李＋助行車的實際裝載空間</p><p class="check">長輩上下車高度、扶手與下客動線</p><p class="check">飯店電梯、停車場及無階梯入口</p><p class="check">還車店、加油要求、機場接駁與春節營業</p><p class="muted">此處是待辦提醒，尚未代表設施已確認。</p></div></div>`}else{c.innerHTML=`<div class="panel"><h2>自己的行程，隨時調整</h2><p>① 選日期 → ② 編輯站點或停留長度 → ③ 後面行程自動重排。</p><p>上、下箭頭調整景點順序；編輯內的日期選單可以把景點移到另一天。</p><p>資料保存在目前瀏覽器，跨裝置請匯出後匯入。網站目前沒有多人即時共編。</p><div class="tools"><button onclick="exportData()">匯出 JSON 備份</button><button onclick="document.getElementById('importFile').click()">匯入備份</button><button onclick="if(confirm('將清除目前修改，恢復初始行程？')){data=structuredClone(initial);save()}">恢復初始行程</button></div><h3>安排狀態</h3><p>已知旅行條件與固定時間已保留；餐廳、路線、花況、無障礙設施與營業時間仍須確認。每日時間是可調整的草案，並非預約紀錄。</p></div>`}
+  const dateStrip = document.getElementById('datesNav');
+  if (dateStrip) dateStrip.scrollLeft = dateScrollLeft;
+}
+
+function edit(id){editing=id;let x=data.items.find(i=>i.id===id)||{day,title:'',duration:60,travel:15,status:'待確認'};form.elements.day.innerHTML=data.days.map((d,i)=>`<option value="${i}">${esc(d[0])}</option>`).join('');for(let k of ['day','title','duration','travel','status','start','place'])form.elements[k].value=x[k]??'';editor.showModal()}form.onsubmit=e=>{e.preventDefault();let x=Object.fromEntries(new FormData(form));for(let k of ['day','duration','travel'])x[k]=Number(x[k]);x.id=editing||crypto.randomUUID();if(editing){const index=data.items.findIndex(i=>i.id===editing);data.items[index]={...data.items[index],...x};}else data.items.push(x);editor.close();save()};function move(id,n){let a=list(),i=a.findIndex(x=>x.id===id);if(!a[i+n])return;let p=data.items.indexOf(a[i]),q=data.items.indexOf(a[i+n]);[data.items[p],data.items[q]]=[data.items[q],data.items[p]];save()}function removeItem(id){if(confirm('刪除此站？')){data.items=data.items.filter(x=>x.id!==id);save()}}function addAlternative(){data.items.push({id:crypto.randomUUID(),day,title:document.getElementById('alternative').value,duration:60,travel:20,status:'待確認'});save()}function exportData(){let u=URL.createObjectURL(new Blob([JSON.stringify(data,null,2)],{type:'application/json'}));let a=document.createElement('a');a.href=u;a.download='okinawa-2027.json';a.click();URL.revokeObjectURL(u)}document.getElementById('importFile').onchange=async e=>{try{let x=JSON.parse(await e.target.files[0].text());if(!Array.isArray(x.days)||x.days.length!==6||!x.days.every(d=>Array.isArray(d)&&/^\d{4}-\d{2}-\d{2}$/.test(d[0])&&Number.isFinite(Number(d[2])))||!Array.isArray(x.items)||!x.items.every(i=>Number.isInteger(i.day)&&i.day>=0&&i.day<6&&typeof i.title==='string'&&Number.isFinite(Number(i.duration))&&i.duration>=0&&Number.isFinite(Number(i.travel))&&i.travel>=0))throw Error();if(confirm('以備份取代目前行程？')){data=x;save()}}catch{alert('無法匯入，請選擇此網站匯出的有效 JSON 備份')}e.target.value=''};
+const weatherUrl = 'https://www.jma.go.jp/bosai/forecast/data/forecast/471000.json';
+const weatherSource = 'https://www.jma.go.jp/bosai/forecast/#area_type=offices&area_code=471000';
+const weatherTab = tabs.indexOf('天氣');
+let forecast = null;
+let weatherLoading = false;
+let weatherError = false;
+
+function openWeather() {
+  tab = weatherTab;
+  render();
+  document.getElementById('content').scrollIntoView({block: 'start'});
+}
+
+function backToItinerary() {
+  tab = 0;
+  render();
+  document.getElementById('content').scrollIntoView({block: 'start'});
+}
+
+function readForecast(payload) {
+  const short = payload[0];
+  const week = payload[1];
+  const update = short?.reportDatetime;
+  const weeklyWeather = week?.timeSeries.find(series => series.areas.some(area => area.weatherCodes));
+  const island = weeklyWeather?.areas.find(area => area.area.code === '471000');
+  if (!update || !island || !weeklyWeather.timeDefines.length) throw new Error('Forecast data missing');
+
+  const weeklyTemps = week.timeSeries.find(series => series.areas.some(area => area.tempsMin));
+  const naha = weeklyTemps?.areas.find(area => area.area.code === '91197');
+  const rows = new Map();
+  weeklyWeather.timeDefines.forEach((timestamp, index) => {
+    const date = timestamp.slice(0, 10);
+    const ti = weeklyTemps?.timeDefines.findIndex(time => time.startsWith(date)) ?? -1;
+    rows.set(date, {
+      date, code: island.weatherCodes[index], rain: island.pops?.[index],
+      low: naha?.tempsMin[ti], high: naha?.tempsMax[ti]
+    });
+  });
+
+  const today = update.slice(0, 10);
+  if (!rows.has(today)) {
+    const shortWeather = short.timeSeries.find(series => series.areas.some(area => area.weatherCodes));
+    const south = shortWeather?.areas.find(area => area.area.code === '471010');
+    const si = shortWeather?.timeDefines.findIndex(time => time.startsWith(today)) ?? -1;
+    if (south?.weatherCodes[si]) {
+      rows.set(today, {date: today, code: south.weatherCodes[si], south: true});
+    }
+  }
+  return {update, rows: [...rows.values()].sort((a, b) => a.date.localeCompare(b.date))};
+}
+
+function weatherLabel(code) {
+  const main = {'1':'晴', '2':'陰', '3':'雨', '4':'雪'};
+  return main[String(code)[0]] ? '以' + main[String(code)[0]] + '為主' : '—';
+}
+
+function forecastNumber(value, unit) {
+  return /^-?\d+$/.test(value ?? '') ? esc(value) + unit : '—';
+}
+
+async function loadWeather() {
+  if (weatherLoading) return;
+  weatherLoading = true;
+  weatherError = false;
+  if (tab === weatherTab) render();
+  try {
+    const response = await fetch(weatherUrl, {cache: 'no-cache', signal: AbortSignal.timeout(10000)});
+    if (!response.ok) throw new Error('Forecast request failed');
+    forecast = readForecast(await response.json());
+  } catch {
+    weatherError = true;
+  } finally {
+    weatherLoading = false;
+    if (tab === weatherTab) render();
+  }
+}
+
+function weatherPage() {
+  const date = data.days[day][0];
+  const matching = forecast?.rows.some(row => row.date === date);
+  const status = weatherLoading ? '正在讀取氣象廳預報…'
+    : weatherError ? '暫時無法取得預報，請重新讀取。'
+    : forecast ? (matching ? `已標出您選的日期 ${esc(date)}。` : `目前發布的預報未涵蓋 ${esc(date)}，接近旅遊日期再來查看。`) : '';
+  const cards = (forecast?.rows ?? []).map(row => `
+    <article class="flight-card weather-card${row.date === date ? ' weather-selected' : ''}">
+      <strong>${esc(row.date.slice(5).replace('-', '/'))}</strong>
+      <span class="muted">${row.south ? '本島中南部' : '沖繩本島'}</span>
+      <h3>${weatherLabel(row.code)}</h3>
+      <p>降雨機率 ${forecastNumber(row.rain, '%')}</p>
+      <p class="muted">那霸低溫 ${forecastNumber(row.low, '°C')} · 高溫 ${forecastNumber(row.high, '°C')}</p>
+    </article>`).join('');
+  const update = forecast ? `<p class="muted">日本氣象廳・沖繩氣象台發布 ${esc(forecast.update.slice(0, 16).replace('T', ' '))}（日本時間）。「—」代表這個欄位目前沒有資料。</p>` : '';
+  return `<section class="panel">
+    <div class="row"><h2>沖繩本島天氣</h2><button onclick="backToItinerary()">← 回每日行程</button></div>
+    <p role="status">${status}</p>
+    <div class="weather-grid">${cards}</div>
+    ${update}
+    <div class="tools"><button onclick="loadWeather()" ${weatherLoading ? 'disabled' : ''}>重新讀取</button>
+      <a href="${weatherSource}" target="_blank" rel="noopener noreferrer">氣象廳原頁（另開分頁） ↗</a></div>
+  </section>`;
+}
+
+const outboundFlight = document.getElementById('outboundFlight');
+const returnFlight = document.getElementById('returnFlight');
+outboundFlight.onchange = () => { data.outboundFlight = outboundFlight.value.trim(); save(); };
+returnFlight.onchange = () => { data.returnFlight = returnFlight.value.trim(); save(); };
+render();
+</script></html>
