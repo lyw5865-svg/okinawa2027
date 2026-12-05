@@ -90,6 +90,12 @@ h2{font-size:30px;font-weight:850;line-height:1.25}
   .dates strong{font-size:22px}
 }
 .stay-list dt{font-weight:750;color:var(--ink);margin-top:1rem}.stay-list dd{margin:.25rem 0 0;overflow-wrap:anywhere;white-space:pre-line}
+ 
+.zone-marker{margin-top:16px;margin-bottom:8px;padding:5px 10px;border-left:4px solid #476b5f;color:var(--ink);font-weight:800}
+.route-links{display:grid;gap:8px}.route-links a{display:inline-block;padding:.3rem 0;font-weight:700}
+.timeline .time time,.timeline .clock-word{overflow-wrap:anywhere}
+.timeline .clock-word{font-size:.76em}
+@media(max-width:460px){.timeline .travel-leg{min-width:0}.timeline .travel-pill{white-space:normal;overflow-wrap:anywhere;max-width:100%}}
 </style><header><div class="brand">島日和 <span class="tiny">OKINAWA JOURNAL</span></div><span>2027 春節 · 家族慢旅</span></header><main><section class="hero"><div><div class="tiny">FEBRUARY 05 — 10, 2027</div><h1>把日子放慢，<br>一起去沖繩。</h1><p class="muted">8 位大人的春節旅行手帳，為每一次停留留點餘裕。</p></div><div class="heroArt" aria-label="沖繩海島插畫"><div class="sun"></div><div class="sea"></div><div class="island"></div><div class="artLabel">海と、桜と、家族。</div></div></section><div class="stats trip-stats">
   <div><span class="muted">旅程</span><b>6 天 5 夜</b></div>
   <div><span class="muted">租車時間</span><b>2/5 12:00 → 2/9 18:00</b></div>
@@ -121,7 +127,7 @@ h2{font-size:30px;font-weight:850;line-height:1.25}
   </div>
 
 </section>
-<nav class="tabs" id="tabs" aria-label="行程分類"></nav><div id="content"></div><footer>行程時間為日本時間；車程為規劃估值，請以當天交通為準。</footer></main><script>
+<nav class="tabs" id="tabs" aria-label="行程分類"></nav><div id="content"></div><footer>2/5 抵達沖繩前用台灣時間，抵達後用日本時間。車程不含等候、停車、上下車與辦理手續；以當天交通為準。</footer></main><script>
 const initial = {
   "days": [
     [
@@ -141,12 +147,12 @@ const initial = {
     ],
     [
       "2027-02-08",
-      "奧武島・COSTCO",
+      "奧武島・Costco",
       600
     ],
     [
       "2027-02-09",
-      "市區・接送與還車",
+      "市區彈性・還車",
       720
     ],
     [
@@ -157,373 +163,459 @@ const initial = {
   ],
   "items": [
     {
+      "clock": "04:30",
+      "title": "長春路出發",
+      "status": "預定",
+      "details": "專車第一站；出發前先裝好行李。",
+      "zone": "台灣時間",
       "day": 0,
-      "title": "專車送機",
-      "duration": 10,
-      "travel": 0,
-      "status": "待確認",
-      "start": "05:00",
-      "place": "新北市板橋區",
-      "id": "260ab98a-1510-4c63-98cf-dd11f6fad249"
+      "id": "day1-stop1"
     },
     {
+      "clock": "約 04:45",
+      "title": "長沙街上車",
+      "ride": "車程 7–16 分鐘",
+      "details": "預估 04:40–04:50；另留約 5 分鐘上車、裝行李。",
       "day": 0,
-      "title": "桃園機場",
-      "duration": 180,
-      "travel": 50,
+      "id": "day1-stop2"
+    },
+    {
+      "clock": "約 05:10",
+      "title": "板橋重慶路上車",
+      "ride": "車程 10–24 分鐘",
+      "details": "預估 05:00–05:15；另留約 5 分鐘上車、裝行李。",
+      "day": 0,
+      "id": "day1-stop3"
+    },
+    {
+      "clock": "約 06:00",
+      "title": "桃園機場第一航廈",
+      "place": "桃園國際機場第一航廈",
+      "ride": "車程 30–45 分鐘",
+      "details": "規劃約 05:45–06:05 抵達；辦理報到、托運及出境。",
+      "day": 0,
+      "id": "day1-stop4"
+    },
+    {
+      "clock": "09:00",
+      "title": "泰國獅航 SL380 起飛",
+      "place": "桃園國際機場第一航廈",
       "status": "已確定",
-      "start": "",
-      "place": "桃園國際機場第一航站",
-      "id": "ac9cba3c-782c-4bfb-b7a0-fbb066c0834a"
+      "day": 0,
+      "id": "day1-stop5"
     },
     {
-      "day": 0,
-      "title": "9:00 泰國獅航 SL380 桃機起飛",
-      "duration": 95,
-      "travel": 0,
+      "clock": "11:15",
+      "title": "抵達那霸國際線",
+      "place": "那霸機場國際線航廈",
       "status": "已確定",
-      "start": "09:00",
-      "place": "桃園機場第一航站",
-      "id": "d2e24b2d-ac98-478f-aeda-3a1136a95174"
+      "details": "入境、取行李；辦完再聯絡租車接駁。",
+      "zone": "日本時間",
+      "day": 0,
+      "id": "day1-stop6"
     },
     {
-      "id": "31a35b24-5b0d-4b16-97c5-6a9977c4ae97",
+      "clock": "約 12:15",
+      "title": "等候租車公司接駁",
+      "place": "那霸機場國際線航廈",
+      "details": "國際線一樓出入口左側 1 號站牌候車；以租車公司最新指示為準。聯絡後通常約 15 分鐘到機場。",
       "day": 0,
-      "title": "11:15 泰國獅航 SL380 抵達那霸",
-      "duration": 60,
-      "travel": 0,
+      "id": "day1-stop7"
+    },
+    {
+      "clock": "約 12:50",
+      "title": "名嘉地租車店辦取車",
+      "place": "Car Rental Okinawa 豊見城市名嘉地256-5",
+      "ride": "接駁行車約 15 分鐘｜地圖估 12–35 分鐘",
+      "details": "到店後另留約 30 分鐘辦租車手續。",
+      "day": 0,
+      "id": "day1-stop8"
+    },
+    {
+      "clock": "約 13:25",
+      "title": "午餐候選｜うるま食堂",
+      "place": "うるま食堂 豊見城市名嘉地136",
+      "status": "候選",
+      "ride": "車程約 1 分鐘",
+      "details": "到店停車、下車時間另留；午餐地點可視當天情況調整。",
+      "day": 0,
+      "id": "day1-stop9"
+    },
+    {
+      "clock": "約 15:25",
+      "title": "HIYORI 入住與休息",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "ride": "由午餐候選出發：走高速約 35–50 分鐘",
+      "details": "長輩留飯店休息。年輕人可視時間到業務超市石川店採買（單程約 7–10 分鐘），來不及就跳過；採買者 17:50 前回到 HIYORI。",
+      "day": 0,
+      "id": "day1-stop10"
+    },
+    {
+      "clock": "18:10",
+      "title": "HIYORI 大廳集合等接駁",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "status": "暫定",
+      "details": "全員在大廳集合；預留點名、收助行車與上下車時間。集合與接駁時間以餐廳確認為準。",
+      "day": 0,
+      "id": "day1-stop11"
+    },
+    {
+      "clock": "18:30",
+      "title": "晚餐｜ぱいかじ 恩納本店",
+      "place": "ぱいかじ 恩納本店 沖縄県国頭郡恩納村冨着573-1",
+      "status": "待確認",
+      "ride": "接駁行車約 3 分鐘｜不含等候及上下車",
+      "details": "12 人；預抓用餐 2 小時，訂位、桌位可用至 20:30 與來回接駁均待店家確認。",
+      "end": "20:30",
+      "day": 0,
+      "id": "day1-stop12"
+    },
+    {
+      "clock": "20:30 後",
+      "title": "搭接駁回 HIYORI",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "status": "暫定",
+      "ride": "接駁行車約 3 分鐘｜不含等候及上下車",
+      "details": "吃完一起由餐廳搭車回飯店；確切回程時間待確認。",
+      "day": 0,
+      "id": "day1-stop13"
+    },
+    {
+      "clock": "11:00",
+      "title": "HIYORI 集合出發",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
       "status": "已確定",
-      "start": "11:15",
-      "place": "那霸機場"
-    },
-    {
-      "day": 0,
-      "title": "等待租車公司接駁車（國際線抵達後，於一樓大廳出入口左手邊1號站牌『1 レンタカー送迎車のりば』等待接駁車。）",
-      "duration": 20,
-      "travel": 0,
-      "status": "待確認",
-      "start": "",
-      "place": "迪斐世 沖繩那霸機場店 (國際線)",
-      "id": "10771250-29e6-4b62-bac3-e28d589b3969"
-    },
-    {
-      "id": "5f9c4c11-bce1-4a90-a5a3-0db16c4f7be6",
-      "day": 0,
-      "title": "租車公司取車",
-      "duration": 30,
-      "travel": 15,
-      "status": "待確認",
-      "start": "",
-      "place": "〒901-0235 沖縄県豊見城市名嘉地256-5"
-    },
-    {
       "day": 1,
-      "title": "飯店早餐後集合出發",
-      "duration": 0,
-      "travel": 0,
-      "status": "待確認",
-      "start": "11:00",
-      "place": "",
-      "id": "a935c609-675f-47f6-81d8-f1211700506a"
+      "id": "day2-stop1"
     },
     {
-      "id": "b420db9f-8a4d-4f9f-b2e6-5541d9e88b0d",
-      "day": 1,
+      "clock": "12:15",
       "title": "岸本食堂 八重岳店｜午餐",
-      "duration": 60,
-      "travel": 75,
-      "status": "待確認"
+      "place": "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
+      "ride": "高速約 45–75 分鐘",
+      "day": 1,
+      "id": "day2-stop2"
     },
     {
-      "id": "17f59f7f-2eab-4bf3-bfc8-1b85abcd5594",
-      "day": 1,
+      "clock": "13:30",
       "title": "八重岳賞櫻",
-      "duration": 75,
-      "travel": 15,
-      "status": "待確認"
+      "place": "八重岳桜の森公園 本部町",
+      "ride": "車程約 5–7 分鐘",
+      "details": "賞花點和停留時間看當天花況；此車程以八重岳櫻之森公園為準。",
+      "day": 1,
+      "id": "day2-stop3"
     },
     {
-      "id": "f44d9d40-92b4-492d-8f30-423cc5671742",
-      "day": 1,
+      "clock": "16:00",
       "title": "返回 HIYORI 休息",
-      "duration": 90,
-      "travel": 75,
-      "status": "待確認"
-    },
-    {
-      "id": "283b060e-efc7-474b-ad5d-021ca5dabbfc",
-      "day": 0,
-      "title": "午餐｜うるま食堂候選",
-      "duration": 60,
-      "travel": 45,
-      "status": "待確認"
-    },
-    {
-      "id": "21b566b2-b482-4a2d-a779-9e38d795733a",
-      "day": 0,
-      "title": "HIYORI Ocean Resort 入住與休息",
-      "duration": 90,
-      "travel": 30,
-      "status": "已確定"
-    },
-    {
-      "id": "c705f837-268a-46b1-af1a-227c86e5764b",
-      "day": 0,
-      "title": "業務超市 宇流麻石川店",
-      "duration": 60,
-      "travel": 10,
-      "status": "待確認",
-      "start": "",
-      "place": "業務超市 宇流麻石川店"
-    },
-    {
-      "id": "45626eb9-2cd3-43e4-809e-e15cf2e11137",
-      "day": 0,
-      "title": "晚餐｜ぱいかじ 恩納店",
-      "duration": 90,
-      "travel": 15,
-      "status": "待確認",
-      "start": "",
-      "place": ""
-    },
-    {
-      "id": "568519f2-7d0e-42ce-8738-5a57fac93785",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "ride": "高速約 55–80 分鐘",
+      "details": "回程時間看當日路況，車程之外預留停車及上下車。",
       "day": 1,
-      "title": "晚餐｜七輪焼肉 安安 石川店",
-      "duration": 90,
-      "travel": 15,
-      "status": "待確認",
-      "start": "18:00",
+      "id": "day2-stop4"
+    },
+    {
+      "clock": "18:00",
+      "title": "晚餐｜七輪燒肉 安安 石川店",
       "place": "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17",
-      "details": "12 人晚餐，訂位待確認。"
-    },
-    {
-      "day": 0,
-      "title": "宿｜沖繩日和海洋度假村",
-      "duration": 60,
-      "travel": 0,
-      "status": "待確認",
-      "start": "",
-      "place": "沖繩日和海洋度假村",
-      "id": "01c06f62-c9d2-4d91-a7b0-527f9c2b0f8b"
-    },
-    {
-      "day": 1,
-      "title": "宿｜沖繩日和海洋度假村",
-      "duration": 60,
-      "travel": 15,
-      "status": "待確認",
-      "start": "",
-      "place": "沖繩日和海洋度假村",
-      "id": "7545cd02-fdf4-4f31-9f38-270ea21bf49d"
-    },
-    {
-      "id": "4f29243a-f491-454b-b816-02aea8427821",
-      "day": 2,
-      "title": "HIYORI 退房",
-      "duration": 30,
-      "travel": 0,
-      "status": "已確定",
-      "start": "",
-      "place": "Hiyori Ocean Resort Okinawa"
-    },
-    {
-      "id": "day3-cocoroar",
-      "day": 2,
-      "title": "Cocoroar CAFE｜午餐＋鬆餅",
-      "duration": 90,
-      "travel": 60,
       "status": "訂位待確認",
+      "ride": "車程約 7 分鐘",
+      "details": "12 人，座位與訂位待確認。",
+      "end": "19:30",
+      "day": 1,
+      "id": "day2-stop5"
+    },
+    {
+      "clock": "晚餐後",
+      "title": "回 HIYORI 休息",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "ride": "車程約 10 分鐘",
+      "day": 1,
+      "id": "day2-stop6"
+    },
+    {
+      "clock": "12:00",
+      "title": "HIYORI 退房",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "status": "已確定",
+      "details": "裝好行李後約 12:30 出發，直接到浦添。",
+      "day": 2,
+      "id": "day3-stop1"
+    },
+    {
+      "clock": "13:30",
+      "title": "Cocoroar CAFE｜午餐＋鬆餅",
       "place": "COCOROAR CAFE 沖縄県浦添市港川2-17-7",
-      "details": "8 人訂位優先 13:30，14:00 備選。前段時間含停車緩衝。"
+      "status": "訂位待確認",
+      "ride": "高速約 30–45 分鐘",
+      "details": "優先 13:30 的 8 人位，14:00 備選；車程之外另留停車時間。",
+      "day": 2,
+      "id": "day3-stop2"
     },
     {
-      "id": "day3-minatogawa",
-      "day": 2,
+      "clock": "約 15:00",
       "title": "港川外人住宅區｜餐後散步",
-      "duration": 30,
-      "travel": 0,
-      "status": "視體力",
       "place": "港川ステイツサイドタウン",
-      "walking": true,
-      "details": "咖啡廳就在街區內，吃完走走、看看老房子和小店，再上車去飯店。"
-    },
-    {
-      "id": "2eaf076a-5bdd-4c8d-b480-ad8ecdd71c03",
+      "status": "視體力",
+      "ride": "同一街區，步行",
+      "details": "想走就看看老房子和小店，長輩累了就直接去飯店。",
       "day": 2,
+      "id": "day3-stop3"
+    },
+    {
+      "clock": "約 16:00",
       "title": "EXES 那霸入住與休息",
-      "duration": 0,
-      "travel": 30,
-      "status": "已確定",
-      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA"
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+      "ride": "港川 → EXES 約 12–35 分鐘",
+      "details": "下客和停車另留時間。飯店車塔限高 1.85 m；租車若超高，由飯店確認平面停車及正門下客方式。",
+      "day": 2,
+      "id": "day3-stop4"
     },
     {
-      "id": "2c7fa6c2-a7fd-434d-9aee-0794b2a12b0a",
+      "clock": "晚餐",
+      "title": "廣島大阪燒｜なお家",
+      "place": "広島お好み焼 なお家 沖縄県那覇市久米2-23-13",
+      "status": "候選",
+      "details": "入住休息後再決定；時間和訂位都還沒定。",
+      "day": 2,
+      "id": "day3-stop5"
+    },
+    {
+      "clock": "11:00",
+      "title": "EXES 集合出發",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
       "day": 3,
-      "title": "早餐｜房間內早餐後11:00飯店集合出發",
-      "duration": 60,
-      "travel": 0,
-      "status": "已確定",
-      "start": "10:00",
-      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA"
+      "id": "day4-stop1"
     },
     {
-      "id": "69b6b0b0-39be-408f-9e93-7a6413d3b3df",
-      "day": 5,
-      "title": "EXES 那霸退房",
-      "duration": 15,
-      "travel": 0,
-      "status": "待確認"
-    },
-    {
-      "id": "fdcac44b-d43d-4596-92ed-867a9ad50af6",
-      "day": 5,
-      "title": "抵達那霸機場國際線／報到",
-      "duration": 115,
-      "travel": 30,
-      "status": "待確認"
-    },
-    {
-      "id": "688f02e5-53af-4606-b6bb-00925fad3188",
-      "day": 5,
-      "title": "08:40 日本越洋航空 NU301 起飛",
-      "duration": 0,
-      "travel": 0,
-      "status": "已確定",
-      "start": "08:40"
-    },
-    {
-      "id": "tomari-20270208-gather",
-      "day": 3,
+      "clock": "約 11:50",
       "title": "奧武島",
-      "duration": 90,
-      "travel": 50,
-      "status": "待確認",
-      "place": "奧武島",
-      "start": ""
-    },
-    {
-      "id": "tomari-20270208-market",
+      "place": "奥武島 南城市",
+      "ride": "車程約 40 分鐘",
       "day": 3,
-      "title": "COSTCO好市多 沖繩店",
-      "duration": 120,
-      "travel": 15,
-      "status": "待確認",
-      "place": "COSTCO好市多 沖繩店",
-      "start": ""
+      "id": "day4-stop2"
     },
     {
-      "id": "tomari-20270208-rest",
+      "clock": "約 13:30",
+      "title": "Costco 好市多｜沖繩南城店",
+      "place": "コストコホールセール 沖縄南城倉庫店",
+      "ride": "車程約 12–15 分鐘",
       "day": 3,
-      "title": "返回飯店",
-      "duration": 60,
-      "travel": 60,
-      "status": "待確認",
-      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
-      "start": ""
+      "id": "day4-stop3"
     },
     {
-      "id": "tomari-20270208-dinner",
+      "clock": "下午",
+      "title": "泊港漁市場",
+      "place": "泊いゆまち 那覇市港町1-1-18",
+      "status": "彈性",
+      "details": "如果前段行程走得早、想逛再去；16:00 後選擇可能較少。各攤春節營業與售完時間不同。",
       "day": 3,
-      "title": "晚餐｜那霸燒肉待定",
-      "duration": 90,
-      "travel": 15,
-      "status": "待確認",
-      "place": "",
-      "start": ""
+      "id": "day4-stop4"
     },
     {
-      "id": "return-20270209-shopping",
+      "clock": "下午",
+      "title": "回 EXES 休息",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+      "ride": "若從 Costco 直返：約 42–43 分鐘",
+      "day": 3,
+      "id": "day4-stop5"
+    },
+    {
+      "clock": "晚餐",
+      "title": "晚餐彈性｜沖繩料理",
+      "status": "現場決定",
+      "details": "不訂位、不定時間。琉貿百貨 B1 ふる里有位就去；也可以到琉貿 2 樓 Food Hall，或在國際通找沖繩料理。",
+      "day": 3,
+      "id": "day4-stop6"
+    },
+    {
+      "clock": "白天",
+      "title": "市區安排彈性",
+      "status": "現場決定",
+      "details": "DFS、新都心、國際通或琉貿百貨都可視當天狀況選；不必每站都去。若去 DFS，與飯店間行車約 15–16 分鐘。",
       "day": 4,
-      "title": "新都心／DFS 購物與午餐",
-      "duration": 160,
-      "travel": 20,
-      "status": "待確認",
-      "place": "沖縄 DFS 那覇",
-      "details": "12:00 從飯店出發，購物與午餐時間可彈性分配，15:00 左右啟程回飯店。"
+      "id": "day5-stop1"
     },
     {
-      "id": "return-20270209-dropoff",
+      "clock": "16:00 前",
+      "title": "長輩回 EXES 那霸",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+      "status": "保留時間",
+      "details": "可提早約 15:30 回飯店休息；回到飯店先下客和卸行李。",
       "day": 4,
-      "title": "送長輩回 EXES 那霸｜16:00 前",
-      "duration": 15,
-      "travel": 30,
+      "id": "day5-stop2"
+    },
+    {
+      "clock": "下午",
+      "title": "駕駛前往加油、還車",
+      "status": "地點待確認",
+      "details": "以租車公司確認的還車點為準；若是名嘉地門市，EXES 直達約 25 分鐘，加油與驗車另留時間。長輩不陪同還車。",
+      "day": 4,
+      "id": "day5-stop3"
+    },
+    {
+      "clock": "18:00 前",
+      "title": "完成還車",
+      "status": "租車期限",
+      "details": "若要搭租車公司的接駁，建議 17:00 左右到店並事先確認最晚接駁時間。其餘人再返回市區會合。",
+      "day": 4,
+      "id": "day5-stop4"
+    },
+    {
+      "clock": "晚餐",
+      "title": "晚餐彈性",
+      "status": "現場決定",
+      "details": "不定餐廳或用餐時間，等還車後看大家體力、回程和座位再決定。",
+      "day": 4,
+      "id": "day5-stop5"
+    },
+    {
+      "clock": "06:00",
+      "title": "EXES 那霸退房",
+      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+      "details": "預留行李及上下車時間。",
+      "day": 5,
+      "id": "day6-stop1"
+    },
+    {
+      "clock": "約 06:45",
+      "title": "抵達那霸機場國際線",
+      "place": "那霸機場國際線航廈",
+      "ride": "車程約 14–16 分鐘",
+      "details": "到航廈後辦理報到與托運；出發前確認航班和送機安排。",
+      "day": 5,
+      "id": "day6-stop2"
+    },
+    {
+      "clock": "08:40",
+      "title": "日本越洋航空 NU301 起飛",
+      "place": "那霸機場國際線航廈",
       "status": "已確定",
-      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
-      "deadline": 960,
-      "details": "暫排 15:30 抵達飯店。長輩之後可選擇飯店休息，或自行逛國際通、琉貿百貨；其餘人前往還車。"
-    },
-    {
-      "id": "return-20270209-fuel",
-      "day": 4,
-      "title": "自行前往加油、整理車輛",
-      "duration": 30,
-      "travel": 30,
-      "status": "待確認",
-      "details": "先在飯店卸下行李與採買品，再依租車公司的規定加油。長輩留在那霸市區。"
-    },
-    {
-      "id": "return-20270209-return",
-      "day": 4,
-      "title": "自行辦理還車｜18:00 前完成",
-      "duration": 30,
-      "travel": 15,
-      "status": "已確定",
-      "details": "暫排 17:00–17:30 辦理，預留 30 分鐘緩衝至租期截止；實際車程及還車手續待確認。"
-    },
-    {
-      "id": "return-20270209-back",
-      "day": 4,
-      "title": "還車後返回那霸市區集合",
-      "duration": 0,
-      "travel": 40,
-      "status": "待確認",
-      "place": "OKINAWA KARIYUSHI RESORT EXES NAHA",
-      "details": "還車後的接駁、計程車或其他交通待確認，暫排 18:10 回到飯店附近。"
-    },
-    {
-      "id": "return-20270209-dinner",
-      "day": 4,
-      "title": "晚餐｜那霸市區餐廳待選",
-      "duration": 90,
-      "travel": 20,
-      "status": "待確認",
-      "details": "暫排 18:30 與長輩一起晚餐，餐廳與集合地點待確認。"
-    },
-    {
-      "day": 3,
-      "title": "宿｜沖繩喜璃愈志度假村-EXES那霸",
-      "duration": 60,
-      "travel": 0,
-      "status": "待確認",
-      "start": "",
-      "place": "沖繩喜璃愈志度假村-EXES那霸",
-      "id": "65654e5d-70ab-4cb4-87a6-2f1e765d5a30"
-    },
-    {
-      "day": 4,
-      "title": "宿｜沖繩喜璃愈志度假村-EXES那霸",
-      "duration": 60,
-      "travel": 0,
-      "status": "待確認",
-      "start": "",
-      "place": "沖繩喜璃愈志度假村-EXES那霸",
-      "id": "ba635e68-846a-493b-91b8-0aa0b0956096"
+      "day": 5,
+      "id": "day6-stop3"
     }
   ],
   "stayNorth": "HIYORI Ocean Resort Okinawa｜2/5–2/7（2 晚）",
   "stayNaha": "OKINAWA KARIYUSHI RESORT EXES NAHA｜2/7–2/10（3 晚）",
-  "car": "Toyota Alphard／Vellfire，8 人座；車款、行李容量與訂單待確認"
+  "car": "保留原租車方案：Toyota Alphard／Vellfire 8 人座。實際車型與行李容量以交車為準；還車地點待確認。",
+  "mapGroups": [
+    [
+      [
+        "台灣｜送機路線（上車點僅概略）",
+        [
+          "台北市中山區長春路",
+          "台北市萬華區長沙街二段",
+          "新北市板橋區重慶路",
+          "桃園國際機場第一航廈"
+        ]
+      ],
+      [
+        "沖繩｜取車後到午餐、飯店",
+        [
+          "Car Rental Okinawa 豊見城市名嘉地256-5",
+          "うるま食堂 豊見城市名嘉地136",
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1"
+        ]
+      ],
+      [
+        "沖繩｜飯店到晚餐接駁",
+        [
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+          "ぱいかじ 恩納本店 沖縄県国頭郡恩納村冨着573-1"
+        ]
+      ]
+    ],
+    [
+      [
+        "八重岳賞櫻往返",
+        [
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+          "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
+          "八重岳桜の森公園 本部町",
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1"
+        ]
+      ],
+      [
+        "飯店到安安石川店",
+        [
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+          "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17"
+        ]
+      ]
+    ],
+    [
+      [
+        "退房後前往咖啡廳、飯店",
+        [
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+          "COCOROAR CAFE 沖縄県浦添市港川2-17-7",
+          "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5"
+        ]
+      ]
+    ],
+    [
+      [
+        "奧武島、Costco、飯店",
+        [
+          "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+          "奥武島 南城市",
+          "コストコホールセール 沖縄南城倉庫店",
+          "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5"
+        ]
+      ]
+    ],
+    [],
+    [
+      [
+        "飯店到那霸機場國際線",
+        [
+          "OKINAWA KARIYUSHI RESORT EXES NAHA 那覇市泉崎1-11-5",
+          "那霸機場國際線航廈"
+        ]
+      ]
+    ]
+  ],
+  "optionalLinks": [
+    [
+      [
+        "業務超市石川店（年輕人彈性）",
+        "業務スーパー 石川店 うるま市"
+      ]
+    ],
+    [],
+    [],
+    [
+      [
+        "泊港漁市場（彈性）",
+        "泊いゆまち 那覇市港町1-1-18"
+      ],
+      [
+        "琉貿百貨｜ふる里／Food Hall",
+        "パレットくもじ デパートリウボウ 那覇市久茂地1-1-1"
+      ]
+    ],
+    [
+      [
+        "DFS（彈性）",
+        "T Galleria Okinawa by DFS 那覇"
+      ],
+      [
+        "琉貿百貨（彈性）",
+        "パレットくもじ デパートリウボウ 那覇市久茂地1-1-1"
+      ]
+    ],
+    []
+  ]
 };
 
 const diningPlaces = [
   {match: /Cocoroar CAFE/i, name: 'Cocoroar CAFE', query: 'COCOROAR CAFE 沖縄県浦添市港川2-17-7', intro: '在浦添港川外人住宅區，午餐和鬆餅一次安排。', source: 'https://cocoroa.gorp.jp/'},
-  {match: /安安 石川店/, name: '七輪焼肉 安安 石川店', query: '七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17', intro: '石川東山的炭火燒肉店，設有停車場。', source: 'https://anan.fuji-tatsu.co.jp/shop/ishikawa/'},
-  {match: /泊港漁市場|泊いゆまち/, name: '泊いゆまち（泊港漁市場）', query: '泊いゆまち 那覇市港町1-1-18', intro: '鮮魚、生魚片及沖繩海產直賣市場。現行公布年中無休、06:00–18:00，各攤營業不同，午後可能售完提早收攤。建議 14:00–15:00 間到訪。', source: 'https://www.tomariiyumachi.com/'},
+  {match: /安安(?: 石川店)?/, name: '七輪焼肉 安安 石川店', query: '七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17', intro: '石川東山的炭火燒肉店，設有停車場。', source: 'https://anan.fuji-tatsu.co.jp/shop/ishikawa/'},
+  {match: /泊港漁市場|泊いゆまち/, name: '泊いゆまち（泊港漁市場）', query: '泊いゆまち 那覇市港町1-1-18', intro: '鮮魚、生魚片及沖繩海產直賣市場。市場公布 06:00–18:00，各攤休假與營業時間不同，午後可能售完提早收攤。', source: 'https://www.tomariiyumachi.com/'},
 
-  {match: /うるま食堂/, name: 'うるま食堂', query: '沖縄 うるま食堂', intro: '第一天的午餐候選。店址與菜單待確認，地圖連結會開啟搜尋結果。'},
+  {match: /うるま食堂/, name: 'うるま食堂', query: 'うるま食堂 豊見城市名嘉地136', intro: '豐見城名嘉地的沖繩家常食堂，第一天午餐候選。'},
   {match: /きしもと食堂|岸本食堂/, name: 'きしもと食堂 八重岳店', query: '沖縄 本部町 きしもと食堂 八重岳店', intro: '老字號沖繩麵店，招牌是柴魚高湯搭配有嚼勁的粗麵，也有沖繩炊飯。'},
-  {match: /ぱいかじ/, name: '沖縄の台所 ぱいかじ 恩納本店', query: '沖縄の台所 ぱいかじ 恩納本店', intro: '恩納村的沖繩料理居酒屋，供應琉球家常菜與下酒小菜。8 人訂位待確認。'},
+  {match: /ぱいかじ/, name: '沖縄の台所 ぱいかじ 恩納本店', query: '沖縄の台所 ぱいかじ 恩納本店', intro: '恩納村的沖繩料理居酒屋，供應琉球家常菜與下酒小菜。12 人訂位及接駁待確認。'},
   {match: /hoppepan|ほっぺパン/i, name: 'hoppepan（ほっぺパン）', query: '沖縄県浦添市内間2-10-10 hoppepan', intro: '浦添的麵包店，有甜麵包、鹹麵包和三明治，適合外帶。'},
   {match: /PORTO del mare|披薩／廣島大阪燒/i, name: 'pizzaPORTO del mare Uojima', query: '那覇 pizzaPORTO del mare Uojima', intro: '那霸的披薩餐廳，適合點幾款披薩一起分食。晚餐候選。'},
   {match: /なお家|廣島大阪燒/, name: '広島お好み焼 なお家', query: '那覇 広島お好み焼 なお家', intro: '廣島風大阪燒候選，以分層鐵板料理為特色。8 人座位與訂位待確認。'}
@@ -540,21 +632,34 @@ function restaurantCards(item) {
 }
 
 const data = initial;
-let day=0,tab=0;const tabs=['每日行程','天氣','住宿與租車'];function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function tm(n){return (n>=1440?'次日 ':'')+String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}function list(){return data.items.filter(x=>x.day===day)}function place(x){return x.place||({'八重岳賞櫻':'沖縄 八重岳','岸本食堂 八重岳店｜午餐':'沖縄 きしもと食堂 八重岳店','嘉手納道之驛｜短停':'沖縄 道の駅かでな','hoppepan 買麵包':'沖縄 hoppepan','HIYORI Ocean Resort 入住與休息':'HIYORI Ocean Resort Okinawa','EXES 那霸入住與休息':'Okinawa EXES Naha','晚餐｜ぱいかじ 恩納店':'沖縄 ぱいかじ 恩納店','PARCO CITY':'沖縄 PARCO CITY','新都心／DFS':'沖縄 DFS 那覇','簡單午餐｜嘉手納驛之館候選':'沖縄 嘉手納 道の駅','晚餐｜ぱいかじ 恩納店候選':'沖縄 ぱいかじ 恩納店'}[x.title])||''}function maps(){let a=list().filter(x=>!x.walking).map(place).filter(Boolean);if(a.length<2)return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(a[0]||'沖縄');return 'https://www.google.com/maps/dir/?api=1&origin='+encodeURIComponent('沖縄 '+a[0])+'&destination='+encodeURIComponent('沖縄 '+a.at(-1))+'&waypoints='+encodeURIComponent(a.slice(1,-1).map(x=>'沖縄 '+x).join('|'))+'&travelmode=driving'}
+let day=0,tab=0;const tabs=['每日行程','天氣','住宿與租車'];function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function tm(n){return (n>=1440?'次日 ':'')+String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}function list(){return data.items.filter(x=>x.day===day)}function place(x){return x.place||''}
+function pin(name){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(name)}
+function mapRoute(points){
+  const params = new URLSearchParams({api:'1',origin:points[0],destination:points.at(-1),travelmode:'driving'});
+  if(points.length>2) params.set('waypoints',points.slice(1,-1).join('|'));
+  return 'https://www.google.com/maps/dir/?'+params;
+}
+function linksForDay(){
+  const a=data.mapGroups[day].map(([name,points])=>[name,mapRoute(points)]);
+  const b=data.optionalLinks[day].map(([name,point])=>[name,pin(point)]);
+  return a.concat(b).map(([name,url])=>`<a href="${esc(url)}" target="_blank" rel="noopener noreferrer">${esc(name)} ↗</a>`).join('');
+}
 let dateScrollLeft = 0;
 
 function render(){
   const previousDateStrip = document.getElementById('datesNav');
   if (previousDateStrip) dateScrollLeft = previousDateStrip.scrollLeft;
 
-  document.getElementById('tabs').innerHTML=tabs.map((x,i)=>`<button class="${i===tab?'active':''}" onclick="tab=${i};render()">${x}</button>`).join('');let c=document.getElementById('content');if(tab===0){let t=Number(data.days[day][2]);let cards=list().map((x,i)=>{const travel=Number(x.travel)||0;t+=travel;if(x.start)t=x.start.split(':').reduce((a,b,i)=>a+Number(b)*(i?1:60),0);let start=t;t+=Number(x.duration);const leg=travel>0?`<div class="travel-leg"><span class="travel-pill"><span aria-hidden="true">↓ </span>${i===0?'前往第一站':'預估車程'} ${travel} 分鐘${i===0?' <span class="estimate">（估）</span>':''}</span></div>`:'';
-return `${leg}<article class="entry"><div class="time"><time aria-label="開始 ${tm(start)}">${tm(start)}</time>${t!==start?`<time class="time-end" aria-label="結束 ${tm(t)}">${tm(t)}</time>`:''}</div><div class="card"><div class="row entry-heading"><h3>${esc(x.title)}</h3><span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span></div>${Number(x.duration)>0?`<div class="muted">停留 ${x.duration} 分鐘</div>`:''}${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${x.deadline && t > x.deadline ? '<p style="color:#b54b39">⚠ 已超過 16:00 回飯店的安排，請縮短前面的行程。</p>' : ''}${day===4&&(x.title.includes('完成還車')||x.id==='return-20270209-return')&&t>1080?'<p style="color:#b54b39">⚠ 排程超出 18:00 還車期限，請縮短前面行程。</p>':''}<div class="tools"><a href="https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(place(x)||'沖縄')}" target="_blank" rel="noopener">地圖 ↗</a></div></div></article>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div></div><div class="note weather-note">
+  document.getElementById('tabs').innerHTML=tabs.map((x,i)=>`<button class="${i===tab?'active':''}" onclick="tab=${i};render()">${x}</button>`).join('');let c=document.getElementById('content');if(tab===0){let cards=list().map(x=>{
+const leg=x.ride ? `<div class="travel-leg"><span class="travel-pill"><span aria-hidden="true">↓ </span>${esc(x.ride)}</span></div>` : '';
+const moment = x.clock.includes(':') ? `<time>${esc(x.clock)}</time>` : `<span class="clock-word">${esc(x.clock)}</span>`;
+return `${x.zone ? `<div class="zone-marker">${esc(x.zone)}</div>` : ''}${leg}<article class="entry"><div class="time">${moment}${x.end ? `<time class="time-end" aria-label="預計結束 ${esc(x.end)}">${esc(x.end)}</time>` : ''}</div><div class="card"><div class="row entry-heading"><h3>${esc(x.title)}</h3>${x.status ? `<span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span>` : ''}</div>${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${place(x) ? `<div class="tools"><a href="${esc(pin(place(x)))}" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>` : ''}</div></article>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div></div><div class="note weather-note">
   <div><strong>每日天氣</strong><br><span class="muted">沖繩本島｜日本氣象廳預報</span></div>
   <button type="button" onclick="openWeather()">查看天氣 →</button>
-</div>${cards?`<div class="timeline" aria-label="每日行程時間軸">${cards}</div>`:'<p>今天沒有安排。</p>'}</section><aside><div class="panel"><div class="tiny">ROUTE OVERVIEW</div><h2>今天怎麼走</h2><div class="route">${list().map((x,i)=>`<span>${i+1} · ${esc(x.title.split('｜')[0])}</span>`).join(' → ')}</div><iframe title="當日區域地圖" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(day<2?'沖縄 '+(day===1?'八重岳':'恩納村'):'沖縄 那覇')}&output=embed"></iframe><p class="muted">區域地圖供定位；導航僅包含已填地點的站點，未定住宿、餐廳與站點不納入。地址與車程待確認。</p><a href="${maps()}" target="_blank" rel="noopener">Google 地圖：已填地點的移動順序 ↗</a></div></aside></div>`}else if(tab===weatherTab){
+</div>${cards?`<div class="timeline" aria-label="每日行程時間軸">${cards}</div>`:'<p>今天沒有安排。</p>'}</section><aside><div class="panel"><div class="tiny">ROUTE OVERVIEW</div><h2>今天怎麼走</h2><div class="route">${list().map((x,i)=>`<span>${i+1} · ${esc(x.title.split('｜')[0])}</span>`).join(' → ')}</div><iframe title="當日區域地圖" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(day<2?'沖縄 '+(day===1?'八重岳':'恩納村'):'沖縄 那覇')}&output=embed"></iframe><p class="muted">未定行程不串入導航。送機上車點在公開版只顯示概略位置。</p><div class="route-links">${linksForDay()}</div></div></aside></div>`}else if(tab===weatherTab){
   c.innerHTML=weatherPage();
   if(!forecast && !weatherLoading && !weatherError) loadWeather();
-}else if(tab===2){c.innerHTML=`<div class="layout"><div class="panel"><h2>住得舒服，移動輕鬆</h2><dl class="stay-list"><dt>2/5–2/7 恩納住宿</dt><dd>${esc(data.stayNorth)}</dd><dt>2/7–2/10 那霸住宿</dt><dd>${esc(data.stayNaha)}</dd><dt>租車備註</dt><dd>${esc(data.car)}</dd></dl><p>租車條件：2027/2/5 12:00–2/9 18:00</p><p class="tag">住宿已安排。實際入住時間、取還車細節與車款待確認。</p></div><div class="panel"><h2>預訂前確認</h2><p class="check">8 位成人＋行李＋助行車的實際裝載空間</p><p class="check">長輩上下車高度、扶手與下客動線</p><p class="check">飯店電梯、停車場及無階梯入口</p><p class="check">還車店、加油要求、機場接駁與春節營業</p><p class="muted">此處是待辦提醒，尚未代表設施已確認。</p></div></div>`}
+}else if(tab===2){c.innerHTML=`<div class="layout"><div class="panel"><h2>住得舒服，移動輕鬆</h2><dl class="stay-list"><dt>2/5–2/7 恩納住宿</dt><dd>${esc(data.stayNorth)}</dd><dt>2/7–2/10 那霸住宿</dt><dd>${esc(data.stayNaha)}</dd><dt>租車備註</dt><dd>${esc(data.car)}</dd></dl><p>租車條件：2027/2/5 12:00–2/9 18:00</p><p class="tag">機票、住宿與租車已安排；實際車款與還車地點待確認。</p></div><div class="panel"><h2>預訂前確認</h2><p class="check">8 位成人＋行李＋助行車的實際裝載空間</p><p class="check">長輩上下車高度、扶手與下客動線</p><p class="check">飯店電梯、停車場及無階梯入口</p><p class="check">還車店、加油要求、機場接駁與春節營業</p><p class="muted">此處是待辦提醒，尚未代表設施已確認。</p></div></div>`}
   const dateStrip = document.getElementById('datesNav');
   if (dateStrip) dateStrip.scrollLeft = dateScrollLeft;
 }
