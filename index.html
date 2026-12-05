@@ -93,8 +93,19 @@ h2{font-size:30px;font-weight:850;line-height:1.25}
  
 .zone-marker{margin-top:16px;margin-bottom:8px;padding:5px 10px;border-left:4px solid #476b5f;color:var(--ink);font-weight:800}
 .route-links{display:grid;gap:8px}.route-links a{display:inline-block;padding:.3rem 0;font-weight:700}
-.timeline .time time,.timeline .clock-word{overflow-wrap:anywhere}
-.timeline .clock-word{font-size:.76em}
+.timeline .time time,.timeline .clock-note,.timeline .clock-word{white-space:nowrap;overflow-wrap:normal;word-break:normal}
+.timeline .time{gap:3px;font-variant-numeric:tabular-nums;-webkit-text-size-adjust:100%;text-size-adjust:100%}
+.timeline .clock-word{font-size:.76em;line-height:1.25}
+.timeline .clock-note{font-size:14px;font-weight:750;line-height:1.15;color:var(--muted)}
+.timeline .zone-marker{position:relative;z-index:1;margin:0;padding:9px 10px;background:var(--paper);box-shadow:0 -8px 0 var(--paper),0 8px 0 var(--paper)}
+@media(max-width:480px){
+  .timeline{--time-width:74px;--rail-gap:16px}
+  .timeline .time{font-size:clamp(20px,5.6vw,24px)}
+  .timeline .time .time-end{font-size:15px}
+}
+@media(max-width:350px){
+  .timeline{--time-width:68px;--rail-gap:14px}
+}
 @media(max-width:460px){.timeline .travel-leg{min-width:0}.timeline .travel-pill{white-space:normal;overflow-wrap:anywhere;max-width:100%}}
 </style><header><div class="brand">島日和 <span class="tiny">OKINAWA JOURNAL</span></div><span>2027 春節 · 家族慢旅</span></header><main><section class="hero"><div><div class="tiny">FEBRUARY 05 — 10, 2027</div><h1>把日子放慢，<br>一起去沖繩。</h1><p class="muted">8 位大人的春節旅行手帳，為每一次停留留點餘裕。</p></div><div class="heroArt" aria-label="沖繩海島插畫"><div class="sun"></div><div class="sea"></div><div class="island"></div><div class="artLabel">海と、桜と、家族。</div></div></section><div class="stats trip-stats">
   <div><span class="muted">旅程</span><b>6 天 5 夜</b></div>
@@ -652,7 +663,10 @@ function render(){
 
   document.getElementById('tabs').innerHTML=tabs.map((x,i)=>`<button class="${i===tab?'active':''}" onclick="tab=${i};render()">${x}</button>`).join('');let c=document.getElementById('content');if(tab===0){let cards=list().map(x=>{
 const leg=x.ride ? `<div class="travel-leg"><span class="travel-pill"><span aria-hidden="true">↓ </span>${esc(x.ride)}</span></div>` : '';
-const moment = x.clock.includes(':') ? `<time>${esc(x.clock)}</time>` : `<span class="clock-word">${esc(x.clock)}</span>`;
+const parsed = x.clock.match(/^(約\s*)?(\d{2}:\d{2})(?:\s*(前|後))?$/);
+const moment = parsed
+  ? `${parsed[1] ? '<span class="clock-note" aria-hidden="true">約</span>' : ''}<time aria-label="${esc(x.clock)}">${esc(parsed[2])}</time>${parsed[3] ? ` <span class="clock-note" aria-hidden="true">${esc(parsed[3])}</span>` : ''}`
+  : `<span class="clock-word">${esc(x.clock)}</span>`;
 return `${x.zone ? `<div class="zone-marker">${esc(x.zone)}</div>` : ''}${leg}<article class="entry"><div class="time">${moment}${x.end ? `<time class="time-end" aria-label="預計結束 ${esc(x.end)}">${esc(x.end)}</time>` : ''}</div><div class="card"><div class="row entry-heading"><h3>${esc(x.title)}</h3>${x.status ? `<span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span>` : ''}</div>${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${place(x) ? `<div class="tools"><a href="${esc(pin(place(x)))}" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>` : ''}</div></article>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div></div><div class="note weather-note">
   <div><strong>每日天氣</strong><br><span class="muted">沖繩本島｜日本氣象廳預報</span></div>
   <button type="button" onclick="openWeather()">查看天氣 →</button>
