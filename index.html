@@ -148,8 +148,8 @@ const initial = {
     ],
     [
       "2027-02-06",
-      "北部・八重岳",
-      660
+      "宇流麻・河畔賞櫻",
+      750
     ],
     [
       "2027-02-07",
@@ -292,57 +292,58 @@ const initial = {
       "id": "day1-stop13"
     },
     {
-      "clock": "11:00",
-      "title": "HIYORI 集合出發",
-      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
-      "status": "已確定",
+      "clock": "上午",
+      "title": "HIYORI 早餐・飯店自由活動",
+      "details": "本日仍住恩納 HIYORI；2/7 退房後才移動至 EXES 那霸。",
       "day": 1,
-      "id": "day2-stop1"
+      "id": "day2-priority-1"
     },
     {
-      "clock": "12:15",
-      "title": "岸本食堂 八重岳店｜午餐",
-      "place": "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
-      "ride": "高速約 45–75 分鐘",
+      "clock": "12:30",
+      "title": "HIYORI 飯店出發",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
       "day": 1,
-      "id": "day2-stop2"
+      "id": "day2-priority-2"
     },
     {
       "clock": "13:30",
-      "title": "八重岳賞櫻",
-      "place": "八重岳桜の森公園 本部町",
-      "ride": "車程約 5–7 分鐘",
-      "details": "賞花點和停留時間看當天花況；此車程以八重岳櫻之森公園為準。",
+      "end": "15:30",
+      "title": "うるマルシェ｜農漁產品中心・簡單午餐",
+      "place": "うるマルシェ 沖縄県うるま市前原183-2",
+      "ride": "行車估 30–45 分鐘｜另預留停車、上下車",
+      "details": "地址：うるま市前原183-2。逛在地農漁產品，可在館內食堂或美食區簡單用餐。",
       "day": 1,
-      "id": "day2-stop3"
+      "id": "day2-priority-3"
     },
     {
-      "clock": "16:00",
-      "title": "返回 HIYORI 休息",
-      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
-      "ride": "高速約 55–80 分鐘",
-      "details": "回程時間看當日路況，車程之外預留停車及上下車。",
+      "clock": "15:55",
+      "end": "17:15",
+      "title": "ヌーリ川・天願川櫻花並木｜賞櫻",
+      "place": "ヌーリ川桜並木道 沖縄県うるま市赤野1393-1",
+      "ride": "行車估 15–20 分鐘｜另留約 5–10 分鐘停車、下車",
+      "details": "赤野1393-1附近為賞櫻區參考定位，不是停車點。2027 活動日期、花況、合法停車及助行車通行路段待確認；當天只走平坦、易進出的短段。",
       "day": 1,
-      "id": "day2-stop4"
+      "id": "day2-priority-4"
     },
     {
       "clock": "18:00",
-      "title": "晚餐｜七輪燒肉 安安 石川店",
-      "place": "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17",
-      "status": "訂位待確認",
-      "ride": "車程約 7 分鐘",
-      "details": "12 人，座位與訂位待確認。",
-      "end": "19:30",
+      "end": "20:00",
+      "title": "晚餐｜いとや（Itoya）壽喜燒",
+      "place": "いとや 沖縄県沖縄市泡瀬1-26-1",
+      "ride": "行車估 20–30 分鐘｜預留停車及入座",
+      "status": "待 VISA 秘書協助預約",
+      "phone": "+81-98-937-1108",
+      "details": "沖縄市泡瀬1-26-1。兩家共12人，8人與4人相鄰兩桌。8人桌須為一般高度餐桌及靠背椅；有長輩使用助行車，請確認從下車點到座位的入口階梯、段差或斜坡。",
       "day": 1,
-      "id": "day2-stop5"
+      "id": "day2-priority-5"
     },
     {
-      "clock": "晚餐後",
-      "title": "回 HIYORI 休息",
+      "clock": "約 21:00",
+      "title": "返回 HIYORI",
       "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
-      "ride": "車程約 10 分鐘",
+      "ride": "行車估 35–50 分鐘｜另預留結帳、集合和上下車",
       "day": 1,
-      "id": "day2-stop6"
+      "id": "day2-priority-6"
     },
     {
       "clock": "12:00",
@@ -538,19 +539,31 @@ const initial = {
     ],
     [
       [
-        "八重岳賞櫻往返",
+        "HIYORI → うるマルシェ",
         [
           "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
-          "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
-          "八重岳桜の森公園 本部町",
-          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1"
+          "うるマルシェ 沖縄県うるま市前原183-2"
         ]
       ],
       [
-        "飯店到安安石川店",
+        "うるマルシェ → 賞櫻區（參考）",
         [
-          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
-          "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17"
+          "うるマルシェ 沖縄県うるま市前原183-2",
+          "ヌーリ川桜並木道 沖縄県うるま市赤野1393-1"
+        ]
+      ],
+      [
+        "賞櫻區（參考）→ いとや",
+        [
+          "ヌーリ川桜並木道 沖縄県うるま市赤野1393-1",
+          "いとや 沖縄県沖縄市泡瀬1-26-1"
+        ]
+      ],
+      [
+        "いとや → HIYORI",
+        [
+          "いとや 沖縄県沖縄市泡瀬1-26-1",
+          "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1"
         ]
       ]
     ],
@@ -593,7 +606,12 @@ const initial = {
         "業務スーパー 石川店 うるま市"
       ]
     ],
-    [],
+    [
+      [
+        "ヌーリ川桜並木道（非停車定位）",
+        "ヌーリ川桜並木道 沖縄県うるま市赤野1393-1"
+      ]
+    ],
     [],
     [
       [
@@ -643,6 +661,104 @@ function restaurantCards(item) {
 }
 
 const data = initial;
+const day2Fallback = {
+  "items": [
+    {
+      "clock": "11:00",
+      "title": "HIYORI 集合出發",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "status": "已確定",
+      "day": 1,
+      "id": "day2-stop1"
+    },
+    {
+      "clock": "12:15",
+      "title": "岸本食堂 八重岳店｜午餐",
+      "place": "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
+      "ride": "高速約 45–75 分鐘",
+      "day": 1,
+      "id": "day2-stop2"
+    },
+    {
+      "clock": "13:30",
+      "title": "八重岳賞櫻",
+      "place": "八重岳桜の森公園 本部町",
+      "ride": "車程約 5–7 分鐘",
+      "details": "賞花點和停留時間看當天花況；此車程以八重岳櫻之森公園為準。",
+      "day": 1,
+      "id": "day2-stop3"
+    },
+    {
+      "clock": "16:00",
+      "title": "返回 HIYORI 休息",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "ride": "高速約 55–80 分鐘",
+      "details": "回程時間看當日路況，車程之外預留停車及上下車。",
+      "day": 1,
+      "id": "day2-stop4"
+    },
+    {
+      "clock": "18:00",
+      "title": "晚餐｜七輪燒肉 安安 石川店",
+      "place": "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17",
+      "status": "訂位待確認",
+      "ride": "車程約 7 分鐘",
+      "details": "12 人，座位與訂位待確認。",
+      "end": "19:30",
+      "day": 1,
+      "id": "day2-stop5"
+    },
+    {
+      "clock": "晚餐後",
+      "title": "回 HIYORI 休息",
+      "place": "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+      "ride": "車程約 10 分鐘",
+      "day": 1,
+      "id": "day2-stop6"
+    }
+  ],
+  "groups": [
+    [
+      "八重岳賞櫻往返",
+      [
+        "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+        "きしもと食堂 八重岳店 沖縄県国頭郡本部町伊野波350-1",
+        "八重岳桜の森公園 本部町",
+        "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1"
+      ]
+    ],
+    [
+      "飯店到安安石川店",
+      [
+        "HIYORI Ocean Resort Okinawa 沖縄県国頭郡恩納村仲泊1055-1",
+        "七輪焼肉 安安 石川店 沖縄県うるま市石川東山1-22-17"
+      ]
+    ]
+  ],
+  "optional": [
+    "許田道之驛（視路況短停）",
+    "道の駅 許田 沖縄県名護市許田17-1"
+  ]
+};
+
+function day2PlanNote() {
+  if (day !== 1) return '';
+  return '<div class="note"><strong>優先方案｜暫定</strong><br>1/25 追蹤宇流麻市櫻花祭公告、花況、停車位置及助行車通行動線。行車時間為規劃估算，不含停車、上下車與等候。</div>';
+}
+
+function day2BackupPanel() {
+  if (day !== 1) return '';
+  const originalStops = day2Fallback.items.map(x => {
+    const title = x.place ? `<a href="${esc(pin(x.place))}" target="_blank" rel="noopener noreferrer">${esc(x.title)} ↗</a>` : esc(x.title);
+    return `<li><strong>${esc(x.clock)}${x.end ? '～' + esc(x.end) : ''}</strong>　${title}${x.ride ? `<br><span class="muted">${esc(x.ride)}</span>` : ''}</li>`;
+  }).join('');
+  const originalRoutes = day2Fallback.groups.map(([label, pts]) => `<a href="${esc(mapRoute(pts))}" target="_blank" rel="noopener noreferrer">${esc(label)} ↗</a>`).join('');
+  const [extraLabel, extraPlace] = day2Fallback.optional;
+  return `<details class="panel"><summary><strong>備案｜八重岳・岸本食堂・安安燒肉</strong></summary>
+    <p class="muted">優先方案不適用時，才考慮走這條路線。安安訂位與接駁尚未取消，實際安排以原確認為準。</p>
+    <ol>${originalStops}<li><a href="${esc(pin(extraPlace))}" target="_blank" rel="noopener noreferrer">${esc(extraLabel)} ↗</a></li></ol>
+    <div class="route-links">${originalRoutes}</div></details>`;
+}
 let day=0,tab=0;const tabs=['每日行程','天氣','住宿與租車'];function esc(s){return String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]))}function tm(n){return (n>=1440?'次日 ':'')+String(Math.floor(n/60)%24).padStart(2,'0')+':'+String(n%60).padStart(2,'0')}function list(){return data.items.filter(x=>x.day===day)}function place(x){return x.place||''}
 function pin(name){return 'https://www.google.com/maps/search/?api=1&query='+encodeURIComponent(name)}
 function mapRoute(points){
@@ -667,10 +783,10 @@ const parsed = x.clock.match(/^(約\s*)?(\d{2}:\d{2})(?:\s*(前|後))?$/);
 const moment = parsed
   ? `${parsed[1] ? '<span class="clock-note" aria-hidden="true">約</span>' : ''}<time aria-label="${esc(x.clock)}">${esc(parsed[2])}</time>${parsed[3] ? ` <span class="clock-note" aria-hidden="true">${esc(parsed[3])}</span>` : ''}`
   : `<span class="clock-word">${esc(x.clock)}</span>`;
-return `${x.zone ? `<div class="zone-marker">${esc(x.zone)}</div>` : ''}${leg}<article class="entry"><div class="time">${moment}${x.end ? `<time class="time-end" aria-label="預計結束 ${esc(x.end)}">${esc(x.end)}</time>` : ''}</div><div class="card"><div class="row entry-heading"><h3>${esc(x.title)}</h3>${x.status ? `<span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span>` : ''}</div>${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${place(x) ? `<div class="tools"><a href="${esc(pin(place(x)))}" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>` : ''}</div></article>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div></div><div class="note weather-note">
+return `${x.zone ? `<div class="zone-marker">${esc(x.zone)}</div>` : ''}${leg}<article class="entry"><div class="time">${moment}${x.end ? `<time class="time-end" aria-label="預計結束 ${esc(x.end)}">${esc(x.end)}</time>` : ''}</div><div class="card"><div class="row entry-heading"><h3>${esc(x.title)}</h3>${x.status ? `<span class="tag ${x.status==='已確定'?'ok':''}">${esc(x.status)}</span>` : ''}</div>${x.details ? `<p class="muted">${esc(x.details)}</p>` : ''}${restaurantCards(x)}${x.phone ? `<div class="tools"><a href="tel:${esc(x.phone)}">${esc(x.phone)}</a></div>` : ''}${place(x) ? `<div class="tools"><a href="${esc(pin(place(x)))}" target="_blank" rel="noopener noreferrer">地圖 ↗</a></div>` : ''}</div></article>`}).join('');c.innerHTML=`<div class="dates" id="datesNav">${data.days.map((d,i)=>`<button class="${day===i?'active':''}" onclick="day=${i};render()"><span class="tiny">DAY 0${i+1}</span><strong>${esc(d[0].slice(5).replace('-',' / '))}</strong><span class="muted">${esc(d[1])}</span></button>`).join('')}</div><div class="layout"><section><div class="row"><div><span class="tiny">YOUR DAILY PLAN</span><h2>${esc(data.days[day][1])}</h2></div></div><div class="note weather-note">
   <div><strong>每日天氣</strong><br><span class="muted">沖繩本島｜日本氣象廳預報</span></div>
   <button type="button" onclick="openWeather()">查看天氣 →</button>
-</div>${cards?`<div class="timeline" aria-label="每日行程時間軸">${cards}</div>`:'<p>今天沒有安排。</p>'}</section><aside><div class="panel"><div class="tiny">ROUTE OVERVIEW</div><h2>今天怎麼走</h2><div class="route">${list().map((x,i)=>`<span>${i+1} · ${esc(x.title.split('｜')[0])}</span>`).join(' → ')}</div><iframe title="當日區域地圖" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(day<2?'沖縄 '+(day===1?'八重岳':'恩納村'):'沖縄 那覇')}&output=embed"></iframe><p class="muted">未定行程不串入導航。送機上車點在公開版只顯示概略位置。</p><div class="route-links">${linksForDay()}</div></div></aside></div>`}else if(tab===weatherTab){
+</div>${day2PlanNote()}${cards?`<div class="timeline" aria-label="每日行程時間軸">${cards}</div>`:'<p>今天沒有安排。</p>'}${day2BackupPanel()}</section><aside><div class="panel"><div class="tiny">ROUTE OVERVIEW</div><h2>今天怎麼走</h2><div class="route">${list().map((x,i)=>`<span>${i+1} · ${esc(x.title.split('｜')[0])}</span>`).join(' → ')}</div><iframe title="當日區域地圖" loading="lazy" src="https://maps.google.com/maps?q=${encodeURIComponent(day<2?'沖縄 '+(day===1?'うるマルシェ':'恩納村'):'沖縄 那覇')}&output=embed"></iframe><p class="muted">${day===1?'賞櫻導航只供區域定位，停車及下客點待確認。':'未定行程不串入導航。送機上車點在公開版只顯示概略位置。'}</p><div class="route-links">${linksForDay()}</div></div></aside></div>`}else if(tab===weatherTab){
   c.innerHTML=weatherPage();
   if(!forecast && !weatherLoading && !weatherError) loadWeather();
 }else if(tab===2){c.innerHTML=`<div class="layout"><div class="panel"><h2>住得舒服，移動輕鬆</h2><dl class="stay-list"><dt>2/5–2/7 恩納住宿</dt><dd>${esc(data.stayNorth)}</dd><dt>2/7–2/10 那霸住宿</dt><dd>${esc(data.stayNaha)}</dd><dt>租車備註</dt><dd>${esc(data.car)}</dd></dl><p>租車條件：2027/2/5 12:00–2/9 18:00</p><p class="tag">機票、住宿與租車已安排；實際車款與還車地點待確認。</p></div><div class="panel"><h2>預訂前確認</h2><p class="check">8 位成人＋行李＋助行車的實際裝載空間</p><p class="check">長輩上下車高度、扶手與下客動線</p><p class="check">飯店電梯、停車場及無階梯入口</p><p class="check">還車店、加油要求、機場接駁與春節營業</p><p class="muted">此處是待辦提醒，尚未代表設施已確認。</p></div></div>`}
